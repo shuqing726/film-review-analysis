@@ -1,0 +1,2106 @@
+{
+  "牛来": {
+    "movie_name": "牛来",
+    "kmeans_representative_10": [
+      {
+        "table": "short_comments",
+        "comment_id": "4919300819",
+        "author": "bad英赛",
+        "rating": 1,
+        "votes": 12778,
+        "comment_time": null,
+        "content": "大家玩梗可以，但如果这种电影能够火和成功，那真的是中国电影最大的悲哀",
+        "sentiment_score": 0.9837,
+        "cluster_id": 12
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4917863677",
+        "author": "Gyd.",
+        "rating": 5,
+        "votes": 11068,
+        "comment_time": null,
+        "content": "感觉好好看啊，推荐大家去看，难得一见的国产佳作，满分一百分，他九十几吧",
+        "sentiment_score": 0.9999,
+        "cluster_id": 10
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4918324281",
+        "author": "2mlziv",
+        "rating": 1,
+        "votes": 9907,
+        "comment_time": null,
+        "content": "可惜跟文牧野和诺兰撞上了，不然绝对票房大爆，影史留名",
+        "sentiment_score": 0.9236,
+        "cluster_id": 10
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4917420060",
+        "author": "万里送行舟",
+        "rating": 5,
+        "votes": 7955,
+        "comment_time": null,
+        "content": "这才是黄昏时代真正的吟游诗人",
+        "sentiment_score": 0.9969,
+        "cluster_id": 5
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4909960814",
+        "author": "豆友QkqFgBnkfE",
+        "rating": 4,
+        "votes": 7410,
+        "comment_time": null,
+        "content": "特别好看推荐大家去看",
+        "sentiment_score": 0.8598,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4918887306",
+        "author": "刘好村",
+        "rating": 5,
+        "votes": 6690,
+        "comment_time": null,
+        "content": "要知道可口可乐第一年也只卖了25瓶，时间自会证明《牛来》的伟大👍🏻",
+        "sentiment_score": 0.0856,
+        "cluster_id": 7
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4916337954",
+        "author": "啦啦啦",
+        "rating": 2,
+        "votes": 5542,
+        "comment_time": null,
+        "content": "烂得难以置信！也算开眼了！二十年前电脑游戏的动画水平，竟然也能上电影院里骗钱！台词精神分裂，剧情重度无聊，给我看疯了！这种片子在大学里都毕不了业吧！怎么做到的？！",
+        "sentiment_score": 0.0011,
+        "cluster_id": 11
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4919075096",
+        "author": "Kaplan",
+        "rating": 1,
+        "votes": 4806,
+        "comment_time": null,
+        "content": "牛来＝NL＝诺兰，天呐都对上了😭😭😭",
+        "sentiment_score": 0.3978,
+        "cluster_id": 4
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4918824863",
+        "author": "朝暮雪",
+        "rating": 1,
+        "votes": 4617,
+        "comment_time": null,
+        "content": "大家明知道《牛来》烂，还偏要去看，因为受够了那些大导演大明星拍的“精致烂片”——几十上百块一张票，剧本稀碎，不知所云。\n《牛来》烂得坦坦荡荡，至少看的时候能实打实笑出声。与其花钱被那些自以为是优秀高雅艺术的“假大空”糊弄，不如捧个场给这个真·烂片，图个乐子，也算给电影圈提个醒：别把观众当傻子。",
+        "sentiment_score": 0.1673,
+        "cluster_id": 17
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4918177222",
+        "author": "tuobeiYe",
+        "rating": null,
+        "votes": 4237,
+        "comment_time": null,
+        "content": "你们到底懂不懂cult片",
+        "sentiment_score": 0.3202,
+        "cluster_id": 13
+      }
+    ],
+    "star_rating_representative_25": {
+      "1_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4919300819",
+          "author": "bad英赛",
+          "rating": 1,
+          "votes": 12778,
+          "comment_time": null,
+          "content": "大家玩梗可以，但如果这种电影能够火和成功，那真的是中国电影最大的悲哀",
+          "sentiment_score": 0.9837,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4918324281",
+          "author": "2mlziv",
+          "rating": 1,
+          "votes": 9907,
+          "comment_time": null,
+          "content": "可惜跟文牧野和诺兰撞上了，不然绝对票房大爆，影史留名",
+          "sentiment_score": 0.9236,
+          "cluster_id": 10
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4919075096",
+          "author": "Kaplan",
+          "rating": 1,
+          "votes": 4806,
+          "comment_time": null,
+          "content": "牛来＝NL＝诺兰，天呐都对上了😭😭😭",
+          "sentiment_score": 0.3978,
+          "cluster_id": 4
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4918824863",
+          "author": "朝暮雪",
+          "rating": 1,
+          "votes": 4617,
+          "comment_time": null,
+          "content": "大家明知道《牛来》烂，还偏要去看，因为受够了那些大导演大明星拍的“精致烂片”——几十上百块一张票，剧本稀碎，不知所云。\n《牛来》烂得坦坦荡荡，至少看的时候能实打实笑出声。与其花钱被那些自以为是优秀高雅艺术的“假大空”糊弄，不如捧个场给这个真·烂片，图个乐子，也算给电影圈提个醒：别把观众当傻子。",
+          "sentiment_score": 0.1673,
+          "cluster_id": 17
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4909918064",
+          "author": "旧书店怪盗",
+          "rating": 1,
+          "votes": 3598,
+          "comment_time": null,
+          "content": "哪个数媒大专生的期末作业吗，这是怎么上院线的😨",
+          "sentiment_score": 0.9583,
+          "cluster_id": 18
+        }
+      ],
+      "2_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4916337954",
+          "author": "啦啦啦",
+          "rating": 2,
+          "votes": 5542,
+          "comment_time": null,
+          "content": "烂得难以置信！也算开眼了！二十年前电脑游戏的动画水平，竟然也能上电影院里骗钱！台词精神分裂，剧情重度无聊，给我看疯了！这种片子在大学里都毕不了业吧！怎么做到的？！",
+          "sentiment_score": 0.0011,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4910005309",
+          "author": "豆豆",
+          "rating": 2,
+          "votes": 1247,
+          "comment_time": null,
+          "content": "给我的感受很糟糕  ，审美，立意和故事情节都不在线，特别是技术，简直十分糟糕",
+          "sentiment_score": 0.5629,
+          "cluster_id": 13
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4920439304",
+          "author": "陈小憨˙Ꙫ˙",
+          "rating": 2,
+          "votes": 398,
+          "comment_time": null,
+          "content": "电源版的杜尚小便池“泉”",
+          "sentiment_score": 0.697,
+          "cluster_id": 18
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4919824571",
+          "author": "忆惜夜",
+          "rating": 2,
+          "votes": 335,
+          "comment_time": null,
+          "content": "刚开始我以为是互联网恶搞，这种画质怎么可能在电影院上映。搜了一下我们这边有一家影院有排片，19.9 元。果断去看看怎么个情况。\n\n到电影院的时候里面已经坐满人了，真的特别夸张，真的是低山臭水遇知音了。大家都买了饮料和零食进来的。\n\n最后一个大哥进来喊了一句，这么多人来吃屎啊。全场大笑，电影正式开始。。\n\n剧情特别正经，但是东北话配音加上这个建模真的特别搞笑，剧情我给一分不能再多了，讲的事情差不多是给小孩子看的。\n\n差不多每三分钟有一个笑点，根本没停过，大家也在讨论剧情，偷录视频，但是在这部片子里一点都没感觉到反感…\n整个电影院里面没有一个正常人。\n\n总之我 25 块钱买的是一下午的快乐，片也确实垃圾，多出来的一分是给的氛围，有一群疯子陪你胡闹。",
+          "sentiment_score": 0.4382,
+          "cluster_id": 1
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4910423529",
+          "author": "小畅",
+          "rating": 2,
+          "votes": 177,
+          "comment_time": null,
+          "content": "水墨国风的美术底子尚可，除此之外全程短板明显。故事单薄空洞，成长线生硬说教，角色没有立体塑造，情节平铺直叙毫无张力，立意喊得空洞，完全撑不起院线长篇体量。",
+          "sentiment_score": 0.9942,
+          "cluster_id": 10
+        }
+      ],
+      "3_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4918885319",
+          "author": "AKang",
+          "rating": 3,
+          "votes": 364,
+          "comment_time": null,
+          "content": "太怀念了，像是多年前和大家一起坐在数媒毕业展的那个下午，全然不知毕业后迎来AI时代",
+          "sentiment_score": 0.8707,
+          "cluster_id": 18
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4920276366",
+          "author": "南三片红豆饭",
+          "rating": 3,
+          "votes": 320,
+          "comment_time": null,
+          "content": "不烂，只是技术拙劣而已，应该说，它有反应节奏，比富春山居图好，它有线性剧情，比逐梦演艺圈强。无非是表达成长的阵痛、朋友的建立、母爱，就是节奏太慢、不懂剪辑，导致片子太长太慢，看的人昏昏欲睡，它是一部很真诚的、很拙劣的，小学生式命题作文",
+          "sentiment_score": 0.9954,
+          "cluster_id": 19
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4923083496",
+          "author": "在光抵达前",
+          "rating": 3,
+          "votes": 62,
+          "comment_time": null,
+          "content": "感情还是真挚的了，甚至有点想哭",
+          "sentiment_score": 0.9901,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4922333848",
+          "author": "傲翔",
+          "rating": 3,
+          "votes": 58,
+          "comment_time": null,
+          "content": "U1S1，《牛来》真不算烂片。它是一部儿童片，就是以前儿童频道放来哄小孩的水准，所以情节极其低幼；加上制作极其粗糙，所以自带一种伪人的魔性感。说到儿童——如果一个丑小孩，只是安安静静、津津有味地玩泥巴，哪怕浑身脏兮兮的，但只要TA不耍熊，不犯贱，不吵闹，那么多数人也不会讨厌TA，反而会露出姨母笑。只有那种没教养、没素质、毫无边界感、边上还有熊爹熊妈护着的熊孩子，才会让人无比厌恶。我们之所以讨厌烂片和熊孩子，其实也是同样道理。",
+          "sentiment_score": 0.9469,
+          "cluster_id": 19
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4921477557",
+          "author": "今天中五百万",
+          "rating": 3,
+          "votes": 57,
+          "comment_time": null,
+          "content": "客观地说，导演母子俩，五年打磨一部作品，最终坚持到院线上映。没撤档，没忽悠，观众得到乐子，院线发行片方赚到钱，全程合规。在当下，这已是难得的奇迹。",
+          "sentiment_score": 0.9964,
+          "cluster_id": 10
+        }
+      ],
+      "4_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4909960814",
+          "author": "豆友QkqFgBnkfE",
+          "rating": 4,
+          "votes": 7410,
+          "comment_time": null,
+          "content": "特别好看推荐大家去看",
+          "sentiment_score": 0.8598,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4920333776",
+          "author": "不答佩斯",
+          "rating": 4,
+          "votes": 2111,
+          "comment_time": null,
+          "content": "许功夫女足20E，不许牛牛1kw？",
+          "sentiment_score": 0.6636,
+          "cluster_id": 7
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4921863839",
+          "author": "春齐光",
+          "rating": 4,
+          "votes": 575,
+          "comment_time": null,
+          "content": "再简陋的真情实感也比最精致的无病呻吟和宏大叙事伟大。",
+          "sentiment_score": 0.8042,
+          "cluster_id": 5
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4919362044",
+          "author": "猫咪不吃鱼",
+          "rating": 4,
+          "votes": 547,
+          "comment_time": null,
+          "content": "好久没这么爆笑过了，谢谢牛来",
+          "sentiment_score": 0.8504,
+          "cluster_id": 7
+        },
+        {
+          "table": "long_reviews",
+          "comment_id": "17772691",
+          "author": "Smile铭_",
+          "rating": 4,
+          "votes": 459,
+          "comment_time": "2026-08-17 21:12:01",
+          "content": "这真的不是烂片！ 本以为是个哗众取宠的作品，结果被深深感染到了（不是反话！） 除了画面粗糙和分镜设计胡来以外，其他的部分真的很多优点，包括建模不多时的画面的高级审美，以下是我的看法！ 它不是常规意义上的好看，除了画面粗糙是最大的特点之外（甚至个别镜头都糊的），...",
+          "sentiment_score": 0.8959,
+          "cluster_id": 2
+        }
+      ],
+      "5_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4917863677",
+          "author": "Gyd.",
+          "rating": 5,
+          "votes": 11068,
+          "comment_time": null,
+          "content": "感觉好好看啊，推荐大家去看，难得一见的国产佳作，满分一百分，他九十几吧",
+          "sentiment_score": 0.9999,
+          "cluster_id": 10
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4917420060",
+          "author": "万里送行舟",
+          "rating": 5,
+          "votes": 7955,
+          "comment_time": null,
+          "content": "这才是黄昏时代真正的吟游诗人",
+          "sentiment_score": 0.9969,
+          "cluster_id": 5
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4918887306",
+          "author": "刘好村",
+          "rating": 5,
+          "votes": 6690,
+          "comment_time": null,
+          "content": "要知道可口可乐第一年也只卖了25瓶，时间自会证明《牛来》的伟大👍🏻",
+          "sentiment_score": 0.0856,
+          "cluster_id": 7
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4918597493",
+          "author": "萝北不是蔬菜",
+          "rating": 5,
+          "votes": 4030,
+          "comment_time": null,
+          "content": "本世纪最伟大的电影，要不是审核严格，这个片名应该叫牛B.",
+          "sentiment_score": 0.0528,
+          "cluster_id": 1
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4917440233",
+          "author": "独脚鸟",
+          "rating": 5,
+          "votes": 3536,
+          "comment_time": null,
+          "content": "继大闹天宫宝莲灯大圣归来哪吒后国产动画又一个里程碑；一声“妈妈！”“牛来？”叩响了中国电影新时代",
+          "sentiment_score": 0.9837,
+          "cluster_id": 12
+        }
+      ]
+    },
+    "bilibili_composite_reviews": [
+      {
+        "bvid": "BV1fmbC6cEny",
+        "video_index": 1,
+        "title": "票房暴涨1000倍的电影《牛来》，讲了个什么故事？",
+        "description": "这电影能有百万票房的？, 视频播放量 1465314、弹幕量 2776、点赞数 22199、投硬币枚数 771、收藏人数 5659、转发人数 8106, 视频作者 雷霆泡芙, 作者简介 如懿传吐槽合订本修订师 1078090939 群聊，相关视频：《牛来》是怎么过审的？票房过亿导演能赚多少钱？，⚡️牛  来⚡️，一句（妈妈）一句（牛来）给我洗脑了，【牛来】全网最全高清片段⚡极致抽象雷霆爆笑⚡一声妈妈喊出整个盛夏 (1)，战力对比:电影《牛来》！谁强谁弱？，带外国女友来看《牛来》她是什么反应",
+        "video_url": "https://www.bilibili.com/video/BV1fmbC6cEny",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "310444709713",
+            "author": "做成人学历提升的张超",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 9129,
+            "comment_time": "2026-08-16 09:30:29",
+            "content": "牛来，讲了一个冥币驱逐劣币的故事[doge]",
+            "sentiment_score": 0.7137
+          },
+          {
+            "comment_id": "310408505809",
+            "author": "顾氏小盗龙",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 3161,
+            "comment_time": "2026-08-15 23:02:43",
+            "content": "随着ai的普及，这类纯手搓烂片越来越少了，大家且看且珍惜吧[doge]",
+            "sentiment_score": 0.9497
+          },
+          {
+            "comment_id": "310480936337",
+            "author": "视频课苏下班时间",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 2985,
+            "comment_time": "2026-08-16 14:56:07",
+            "content": "去电影院看这个就像这样[笑哭]",
+            "sentiment_score": 0.8461
+          },
+          {
+            "comment_id": "310714762177",
+            "author": "溪山钓隐",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 2489,
+            "comment_time": "2026-08-18 10:32:17",
+            "content": "瞧这。。。[滑稽]",
+            "sentiment_score": 0.2744
+          },
+          {
+            "comment_id": "310649951313",
+            "author": "AAA肘击王荷鲁斯",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 1523,
+            "comment_time": "2026-08-17 19:54:55",
+            "content": "有点像豆汁，难喝到吐，不过因为有食品安全证，反而都想试试这有多难喝了[doge_金箍]",
+            "sentiment_score": 0.7533
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      },
+      {
+        "bvid": "BV138bB6ME66",
+        "video_index": 2,
+        "title": "你真的看懂牛来了吗？全网第一牛来万字解析！带你走进2026最佳国漫的世界！【无掩体干拉片】",
+        "description": "ok咱也是赤上热乎的了，这波全网第一万字解析，绝对权威，这将让你颠覆对《牛来》的所有偏见！虽然说上期杂谈说只当第一期杂谈不存在，可最后还是回来做了一期，因为《牛来》值得我这么去做，我对信雨萌导演的仰慕之情如滔滔江水连绵不绝，并认为他将是未来超越诺兰的一颗巨星。牛学家们，现在三连关注入股还来得及！我们一起牛来！另外感谢@庄生晓梦Void  制作的牛来jumstyle视频以及各路网友撰写的文案和制作的, 视频播放量 59475、弹幕量 1600、点赞数 2051、投硬币枚数 984、收藏人数 1065、转发人数 936, 视频作者 kaluks, 作者简介 乌贼王大人，您简直如神明在世般伟大！！！！\n鸽子区画饼up主，喜欢请在此留下烙印。\nQQ群：705143413 贴吧:kaluks 欢迎骚扰，相关视频：到底什么人在支持《牛来》啊？！恶心！真恶心！！，看完牛来哭了半个小时，假如牛来经费充足，造孽啊！年度动画大作《牛来》，看完感觉灵魂都被碾碎了！，《牛来》是怎么过审的？票房过亿导演能赚多少钱？，【牛来】全网最全高清片段⚡极致抽象雷霆爆笑⚡一声妈妈喊出整个盛夏 (1)",
+        "video_url": "https://www.bilibili.com/video/BV138bB6ME66",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "314080824624",
+            "author": "牛八蓬莱蓝莉莉C",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 197,
+            "comment_time": "2026-08-18 08:41:05",
+            "content": "最后的那个战车，表面上是导演的糟糕的技术力，本质上以我的理解就是，从牛这个动物本身或者是其他动物本身，当看到人类的东西出现在它们面前时，超出了它们认知的认知。\n当然也有可能就是糟糕的技术力，或者说无意于佳乃佳了[吃瓜]",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "314067372176",
+            "author": "雨润春生",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 179,
+            "comment_time": "2026-08-18 02:30:24",
+            "content": "是的，就是勇气与成长的优质动画[doge]但是不知道为什么这么多人觉得他一文不值，不知道大家都说很烂。感觉都没认真看,你问他为啥牛来能直立行走都不知道。（因为在做梦）\n你可以说技术不行，台词不行，运镜不好。但是作为动画片我觉得，内核不差",
+            "sentiment_score": 0.0012
+          },
+          {
+            "comment_id": "314235536256",
+            "author": "铁血大团子",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 84,
+            "comment_time": "2026-08-19 11:37:50",
+            "content": "出周边了，质量意外地好",
+            "sentiment_score": 0.9705
+          },
+          {
+            "comment_id": "311168967617",
+            "author": "掟上今日子物语",
+            "user_level": 3,
+            "ip_location": "未知",
+            "like_count": 82,
+            "comment_time": "2026-08-21 16:02:20",
+            "content": "这片就适合七夕看[吃瓜]",
+            "sentiment_score": 0.4816
+          },
+          {
+            "comment_id": "314167242048",
+            "author": "锂锂子official",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 81,
+            "comment_time": "2026-08-18 20:51:36",
+            "content": "《牛来》这个电影一共86分钟，开头一只鸟飞了5分钟寓意集合竞价休盘5分钟，我就敢说这是历史上最好的一部现实题材动画电影，没有之一！当所有人群嘲它粗糙的建模和电影质感时，殊不知，电影所表达的内核精神，最能引起共情的人是当今的千万股民们！现实世界把他们砸得头破血流，大梦一场盼牛来，便是散户三十载的集体隐喻。片名“牛来”，谐音“牛市来”，恰好戳中无数A股散户埋藏多年的期盼。\n故事大多发生在一场梦境里。初生小牛牛来对草原满怀向往，却不断遭遇干旱、严寒与危机。它在磨难中褪去怯懦，学会坚韧与担当，以为熬过苦难就能迎来曙光。可梦境被呼啸的火车骤然击碎，梦醒之后，也只是“似乎如梦所愿”，没有皆大欢喜的圆满。\n\n像极了A股三十多年的真实图景。一代代散户怀揣期待入场，历经一轮轮牛熊起落，在亏损与震荡里磨平心性，完成心智的成长，付出了时间与本金，却迟迟等不来自己的“牛来”。\n影片没有讲股市，却映照了普通投资者的集体心境：苦难未必立刻兑换回报，修行完成，却还在等待那个迟迟未至的希望。\n电影中每一次“牛来”的呼喊，极其震撼，令人动容！\n时间会证明这将是被历史铭记划时代的真正好电影！",
+            "sentiment_score": 1.0
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      }
+    ]
+  },
+  "哪吒之魔童闹海": {
+    "movie_name": "哪吒之魔童闹海",
+    "kmeans_representative_10": [
+      {
+        "table": "short_comments",
+        "comment_id": "4426903456",
+        "author": "Fang",
+        "rating": 3,
+        "votes": 36553,
+        "comment_time": null,
+        "content": "烦透了这种高层隐身、中层搞事、底层遭殃的设定，无数次看得我血压飙升，哪吒虽然设定是魔，行事倒是深受忠孝仁义那套东西束缚，也不知道到底反了个啥？",
+        "sentiment_score": 0.9999,
+        "cluster_id": 14
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4427073894",
+        "author": "朝暮雪",
+        "rating": 3,
+        "votes": 34079,
+        "comment_time": null,
+        "content": "很多桥段很低俗，第一部就有这样的问题，但就是不改，因为导演觉得拍得再低俗都有大把的人去看，不缺你一个。\n踩裙子、做藕粉的时候抠脚、擤鼻涕、猪放屁、随地大小便、喝尿、喝呕吐物，虽然最后没喝，但还是令人深感不适。\n导演似乎以为屎尿屁等低俗元素等同于喜剧，却不知道高级的喜剧可以让人开怀大笑的同时保持内容的雅洁，更何况这部电影的大多数受众还是小朋友。\n电影所探讨的打破宿命、反对不公本应体现在内核上，而电影中这些精神全都浮于表面，导演以为仅仅通过赋予哪吒一个奇特的长相，以及吊儿郎当、没有教养的形象就能展现其反抗精神，这和叛逆期的初中生的理解无异。\n为了多卖票房炒CP、卖腐，不能拍同性片就通过打擦边球的方式吸引观众，骗喜欢看此类情节的人去看，又当又立，但你有没有想过有些观众只是想看正经国漫，不想看卖腐？",
+        "sentiment_score": 0.9999,
+        "cluster_id": 12
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4429745753",
+        "author": "海底",
+        "rating": 5,
+        "votes": 28145,
+        "comment_time": null,
+        "content": "申公豹：小镇做题家的一生",
+        "sentiment_score": 0.9983,
+        "cluster_id": 11
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4426777859",
+        "author": "郑允昶",
+        "rating": 1,
+        "votes": 16945,
+        "comment_time": null,
+        "content": "流传了上千年的传统故事，被胡编乱造。加入低俗的台词和尴尬的笑料",
+        "sentiment_score": 0.4233,
+        "cluster_id": 11
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4429873335",
+        "author": "丁小雨",
+        "rating": 4,
+        "votes": 16270,
+        "comment_time": null,
+        "content": "感觉“我命由我不由天”的是申公豹，申公豹真的好努力，努力的小镇做题家，努力攀附强者才能让自己出人头地，好想哭",
+        "sentiment_score": 0.9999,
+        "cluster_id": 7
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4426743530",
+        "author": "居无间",
+        "rating": 5,
+        "votes": 16045,
+        "comment_time": null,
+        "content": "饺子的水准真的稳。本片是对第一部的全面升级，阴阳美学更加极致，水与火、红与蓝、善与恶等等元素多番碰撞与交融，最终激发出了澎湃而恢弘的冲击力。这一部的变身以及兵器的运用更燃、更爽，且富有想象力。情绪上依然是笑与泪兼具。内核上又不止于对命运不公的反抗，与不公斗争的不再只是哪吒，还有困于既定约束下退无可退的许多小人物，而当个体变成群体后，对个人命运的刻画变为对时代命运的洞察，这种主题上的升华让影片更有回味。值得二刷。",
+        "sentiment_score": 1.0,
+        "cluster_id": 10
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4426743085",
+        "author": "boboan",
+        "rating": 5,
+        "votes": 15283,
+        "comment_time": null,
+        "content": "何为“反父权”？79年的哪吒直观地以“反父亲的教导”来代表反父权的思想，19年的魔童哪吒横空出世，哪吒也得以拥有一对爱自己的爸妈，于是反父权=反命运，拒绝标签，我命由我。如果说第一部的反父权是直白对父系权威和命运掌控的反抗，那么25年第二部中的思路则全方位转变：哪吒不再为了反抗而反抗，这反而会导向另一个极端的禁锢；哪吒选择在看清了一切规则后抽身其外，不留任何转圜和调和的余地。我们多少也收到过所谓仙翁的‘绿牌’，但当你祛除所有泡沫，或许发现绿灯红灯根本没那么重要，走对自己的路，是魔又如何？！",
+        "sentiment_score": 1.0,
+        "cluster_id": 14
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4426746507",
+        "author": "茗政",
+        "rating": 4,
+        "votes": 14718,
+        "comment_time": null,
+        "content": "虽没有第一部“我命由我不由天”的惊艳金句，但更多了些“怎能不知道这世间的规则，由谁所定？”的结构性思考，无量仙翁的“个体失范代替制度失范”真是最佳切口。狠狠期待第三部！",
+        "sentiment_score": 1.0,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4426957418",
+        "author": "南赫",
+        "rating": 2,
+        "votes": 12585,
+        "comment_time": null,
+        "content": "母亲为爱牺牲，仙鹤也要护老登；裙子软绵可撕，石矶也要服美役。",
+        "sentiment_score": 0.9988,
+        "cluster_id": 11
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4427145500",
+        "author": "北极栗",
+        "rating": 2,
+        "votes": 10062,
+        "comment_time": null,
+        "content": "初一看到哪吒对着父母哭喊对不起就是我渡的第一劫",
+        "sentiment_score": 0.9919,
+        "cluster_id": 14
+      }
+    ],
+    "star_rating_representative_25": {
+      "1_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4426777859",
+          "author": "郑允昶",
+          "rating": 1,
+          "votes": 16945,
+          "comment_time": null,
+          "content": "流传了上千年的传统故事，被胡编乱造。加入低俗的台词和尴尬的笑料",
+          "sentiment_score": 0.4233,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426820676",
+          "author": "愿望都会实现",
+          "rating": 1,
+          "votes": 5163,
+          "comment_time": null,
+          "content": "申公豹的爸是闪电侠😅",
+          "sentiment_score": 0.7662,
+          "cluster_id": 0
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4430699457",
+          "author": "She is someone",
+          "rating": 1,
+          "votes": 2641,
+          "comment_time": null,
+          "content": "这部片表明，就算父母以身作则处处自律，孩子也可以根本没学到一点。一个小孩成天勾背插兜翻白眼，坐没坐样站没站相，怀疑非李靖夫妇养大，一天到晚暴戾歇斯底里全赖魔丹入体？强行给一个四处闯祸的黄毛套上孝子的外壳给他洗白，现实生活中只配丢进少管所和部队往死里揍。配角建模高度相似，引路厕所的女使和哪吒妈以及动画版白蛇青蛇几乎就只是服化道的区别，共用一个脸。女性角色都没什么好的表现，石叽莫名其妙被铲除甚至被暗讽“丑胖还自恋”的形象，女使裙子被踩掉为不失态换衣服间接导致哪吒跑错厕所，出馊主意挑事的是龙妹，噶的不是李靖而是哪吒妈，高光全部给男人。主创到处吹自己多么死磕特效，怎么不说一下低俗猥琐桥段、歧视结巴梗、屎尿屁做藕粉，借红色风大杀四方，问题是西方动画哪里惹到你了你一副登门复仇的宣传架势这算不算自卑？",
+          "sentiment_score": 0.9995,
+          "cluster_id": 4
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4437010544",
+          "author": "懒得起名烦躁",
+          "rating": 1,
+          "votes": 2147,
+          "comment_time": null,
+          "content": "老天奶啊，这么多年过去，我们群众的欣赏水平是越来越烂了。",
+          "sentiment_score": 0.8591,
+          "cluster_id": 17
+        },
+        {
+          "table": "long_reviews",
+          "comment_id": "16458713",
+          "author": "北桥",
+          "rating": 1,
+          "votes": 1938,
+          "comment_time": "2025-01-30 01:14:07",
+          "content": "牢记一点：销量和质量没有必然关系，否则中国最好的文学作品是《斗破苍穹》。 二次编辑（2.9）： 最近又输入和输出了很多思想和创作方面的东西，也和很多人聊了很多，最后一次在这里表明我的态度： 我不会改变我对这部影片的任何评价。 倒是需要额外解释一下，上次编辑的原意是...",
+          "sentiment_score": 0.9947,
+          "cluster_id": 15
+        }
+      ],
+      "2_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4426957418",
+          "author": "南赫",
+          "rating": 2,
+          "votes": 12585,
+          "comment_time": null,
+          "content": "母亲为爱牺牲，仙鹤也要护老登；裙子软绵可撕，石矶也要服美役。",
+          "sentiment_score": 0.9988,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4427145500",
+          "author": "北极栗",
+          "rating": 2,
+          "votes": 10062,
+          "comment_time": null,
+          "content": "初一看到哪吒对着父母哭喊对不起就是我渡的第一劫",
+          "sentiment_score": 0.9919,
+          "cluster_id": 14
+        },
+        {
+          "table": "long_reviews",
+          "comment_id": "16459075",
+          "author": "云霁",
+          "rating": 2,
+          "votes": 5546,
+          "comment_time": "2025-01-30 04:07:28",
+          "content": "凌晨三点没精力整理思路了，乱七八糟想到哪儿写到哪儿 有剧透慎点 · 特效画面非常好，完全值回票钱了，图个大过年的不想费脑子，就想看个视效的，直接买票冲，完全没问题✓，想带点脑子看剧情的，建议是三思吧。 · 四海龙王第一次打上陈塘关，李靖殷夫人看到哪吒有危险就立...",
+          "sentiment_score": 0.0554,
+          "cluster_id": 3
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4433628886",
+          "author": "鲸鱼马戏团",
+          "rating": 2,
+          "votes": 5258,
+          "comment_time": null,
+          "content": "在燃些什么？又在反抗什么？无量仙翁无法代表压迫哪吒/龙族的体系，甚至连阐教都代表不了，只是被抽空的单纯“坏人”，你都理解不了他的危机感来自于何处，看看装死的“师尊”，感觉第三部又要回到“大领导好，小领导坏”的老套路。哪吒的蜕变和成长始终被控制在安全区间内，他无需为陈塘关千万被屠灭的百姓负责，无需为那些被他抓去炼丹的妖族负责，无需为自己一时冲动击伤的友军负责，甚至他屡次“拼命”也无需付出任何代价。唯一真正牺牲的母亲只是观众的催泪弹，哪吒的变身器，是太过工具化太过陈旧的设计。",
+          "sentiment_score": 1.0,
+          "cluster_id": 5
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4438514457",
+          "author": "流泪狗狗头",
+          "rating": 2,
+          "votes": 4210,
+          "comment_time": null,
+          "content": "到底是谁在夸？给吐槽哪吒的评论都狠狠点了赞,剧情毫无逻辑，一切只是为了打而打;人物扁平毫无张力，冲突产生都是因为性子太急话没说清楚;节奏太奇怪，从头打到尾还不是层层递进，大家都在一直看表;费尽心思逗人笑但是真的不好笑，尴尬的脚趾扣出玉虚宫。特效又不是没看过好的，如果它是国外电影看看豆瓣打几分。想到一张票60我就心痛，再想到它要成为影史第一我更为中国电影心痛。",
+          "sentiment_score": 0.9953,
+          "cluster_id": 12
+        }
+      ],
+      "3_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4426903456",
+          "author": "Fang",
+          "rating": 3,
+          "votes": 36553,
+          "comment_time": null,
+          "content": "烦透了这种高层隐身、中层搞事、底层遭殃的设定，无数次看得我血压飙升，哪吒虽然设定是魔，行事倒是深受忠孝仁义那套东西束缚，也不知道到底反了个啥？",
+          "sentiment_score": 0.9999,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4427073894",
+          "author": "朝暮雪",
+          "rating": 3,
+          "votes": 34079,
+          "comment_time": null,
+          "content": "很多桥段很低俗，第一部就有这样的问题，但就是不改，因为导演觉得拍得再低俗都有大把的人去看，不缺你一个。\n踩裙子、做藕粉的时候抠脚、擤鼻涕、猪放屁、随地大小便、喝尿、喝呕吐物，虽然最后没喝，但还是令人深感不适。\n导演似乎以为屎尿屁等低俗元素等同于喜剧，却不知道高级的喜剧可以让人开怀大笑的同时保持内容的雅洁，更何况这部电影的大多数受众还是小朋友。\n电影所探讨的打破宿命、反对不公本应体现在内核上，而电影中这些精神全都浮于表面，导演以为仅仅通过赋予哪吒一个奇特的长相，以及吊儿郎当、没有教养的形象就能展现其反抗精神，这和叛逆期的初中生的理解无异。\n为了多卖票房炒CP、卖腐，不能拍同性片就通过打擦边球的方式吸引观众，骗喜欢看此类情节的人去看，又当又立，但你有没有想过有些观众只是想看正经国漫，不想看卖腐？",
+          "sentiment_score": 0.9999,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4439795188",
+          "author": "马二",
+          "rating": 3,
+          "votes": 8486,
+          "comment_time": null,
+          "content": "好棒的特效，好俗的剧本，好疯狂的大众。",
+          "sentiment_score": 0.9588,
+          "cluster_id": 15
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4436445115",
+          "author": "4421",
+          "rating": 3,
+          "votes": 5309,
+          "comment_time": null,
+          "content": "好燃不知道在燃什么 但是确实很燃 但是确实不知道在燃什么",
+          "sentiment_score": 0.9676,
+          "cluster_id": 0
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4427796429",
+          "author": "不法之徒.",
+          "rating": 3,
+          "votes": 4193,
+          "comment_time": null,
+          "content": "有顶级美术和特效却没有优秀文本承托的电影。\n台词不接地气，笑话或低俗或突兀，剧情之间衔接不够，形成割裂。内核更陈旧肤浅，摆脱不了父慈子孝、宏大集体主义的戏码，无法跟原版哪吒削肉剔骨的反父权精神比拟，所谓反强权反阶级叙事是靠异常直白简单的正邪对立来塑造的，套了一个身份的矛盾而已，并且在这个对立中又堆叠出集体主义。最肤浅到可笑的是天天挂在嘴上的反抗命运，不过靠响亮的大嗓门和天生自带的神力成就，驱动因子总是愤怒居多（人物已经扁平了），到头来一口少年热血也很落俗。\n“若天地不容我，我就扭转乾坤，若没有路，我就踏出一条路”这种台词土得我印象深刻。\n//竟然还有那么低级的政治隐喻，和美国相关的就可以让网友过一把民族情绪高潮瘾了，此地吹这个二流导演倒也不惊讶，不能睁眼看看世界只会觉得这样的电影是天花板咯。",
+          "sentiment_score": 1.0,
+          "cluster_id": 12
+        }
+      ],
+      "4_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4429873335",
+          "author": "丁小雨",
+          "rating": 4,
+          "votes": 16270,
+          "comment_time": null,
+          "content": "感觉“我命由我不由天”的是申公豹，申公豹真的好努力，努力的小镇做题家，努力攀附强者才能让自己出人头地，好想哭",
+          "sentiment_score": 0.9999,
+          "cluster_id": 7
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426746507",
+          "author": "茗政",
+          "rating": 4,
+          "votes": 14718,
+          "comment_time": null,
+          "content": "虽没有第一部“我命由我不由天”的惊艳金句，但更多了些“怎能不知道这世间的规则，由谁所定？”的结构性思考，无量仙翁的“个体失范代替制度失范”真是最佳切口。狠狠期待第三部！",
+          "sentiment_score": 1.0,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426742976",
+          "author": "蝴蝶不梦庄周",
+          "rating": 4,
+          "votes": 5977,
+          "comment_time": null,
+          "content": "贴合时代背景，幽默的片段的确能够吸引娱乐时代大众审美；总的来说：不管从特效，人物设定，造型设计，还是台词，配音演员的表现都值得一看，这是一个好的开始，或者说国漫已经在路上了",
+          "sentiment_score": 1.0,
+          "cluster_id": 9
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4378404853",
+          "author": "[未注销]",
+          "rating": 4,
+          "votes": 5126,
+          "comment_time": null,
+          "content": "《哪吒第二部：战火陈塘》。\n讲出来了；看进去了。",
+          "sentiment_score": 0.9463,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426744881",
+          "author": "ChristopherCC",
+          "rating": 4,
+          "votes": 4625,
+          "comment_time": null,
+          "content": "能不能别放3D版本。",
+          "sentiment_score": 0.4912,
+          "cluster_id": 0
+        }
+      ],
+      "5_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4429745753",
+          "author": "海底",
+          "rating": 5,
+          "votes": 28145,
+          "comment_time": null,
+          "content": "申公豹：小镇做题家的一生",
+          "sentiment_score": 0.9983,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426743530",
+          "author": "居无间",
+          "rating": 5,
+          "votes": 16045,
+          "comment_time": null,
+          "content": "饺子的水准真的稳。本片是对第一部的全面升级，阴阳美学更加极致，水与火、红与蓝、善与恶等等元素多番碰撞与交融，最终激发出了澎湃而恢弘的冲击力。这一部的变身以及兵器的运用更燃、更爽，且富有想象力。情绪上依然是笑与泪兼具。内核上又不止于对命运不公的反抗，与不公斗争的不再只是哪吒，还有困于既定约束下退无可退的许多小人物，而当个体变成群体后，对个人命运的刻画变为对时代命运的洞察，这种主题上的升华让影片更有回味。值得二刷。",
+          "sentiment_score": 1.0,
+          "cluster_id": 10
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4426743085",
+          "author": "boboan",
+          "rating": 5,
+          "votes": 15283,
+          "comment_time": null,
+          "content": "何为“反父权”？79年的哪吒直观地以“反父亲的教导”来代表反父权的思想，19年的魔童哪吒横空出世，哪吒也得以拥有一对爱自己的爸妈，于是反父权=反命运，拒绝标签，我命由我。如果说第一部的反父权是直白对父系权威和命运掌控的反抗，那么25年第二部中的思路则全方位转变：哪吒不再为了反抗而反抗，这反而会导向另一个极端的禁锢；哪吒选择在看清了一切规则后抽身其外，不留任何转圜和调和的余地。我们多少也收到过所谓仙翁的‘绿牌’，但当你祛除所有泡沫，或许发现绿灯红灯根本没那么重要，走对自己的路，是魔又如何？！",
+          "sentiment_score": 1.0,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4382838815",
+          "author": "团小纸",
+          "rating": 5,
+          "votes": 8439,
+          "comment_time": null,
+          "content": "中国人有共同集体记忆的神话传说一定会提到哪吒闹海，所以春节看哪吒也是属于中国人自己的仪式感！延续第一部的优秀人设，第二部每个人物形象依旧很饱满，龙爸龙姑都好美！不过我还是最爱哪吒，他对于身份的自我认同与他的觉醒程度正相关的，让人觉得充满力量，一声声发问和呐喊震耳欲聋！真棒！2025用好电影开个好年！",
+          "sentiment_score": 1.0,
+          "cluster_id": 4
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4422773414",
+          "author": "小烨",
+          "rating": 5,
+          "votes": 3292,
+          "comment_time": null,
+          "content": "中国传统神话故事需要在创新中传承，哪吒系列就是一个好案例。哪吒本来就是我很喜欢的一个神话人物，他与悟空极为相似，这二者之所以能让人们代代相传反复改编成影视、游戏，就是因为他们有着打破刻板印象、打破世俗规训的反叛精神。很喜欢电影里的台词“小爷是魔，那又如何”，延续了这个IP的最重要的核心“不认命”，老子就是要跟天斗跟地斗跟命运斗到底。当拥有的被剥夺，那就奋起反抗，“我活不活无所谓”，有种“宁为玉碎，不为瓦全”的悲壮。哪吒誓死不从、逆天改命，大部分进步都是从“不盲从、不认命”开始，我偏要走出自己的路，步履不停，便是自救之法。",
+          "sentiment_score": 1.0,
+          "cluster_id": 6
+        }
+      ]
+    },
+    "bilibili_composite_reviews": [
+      {
+        "bvid": "BV1EXtTzMEtW",
+        "video_index": 1,
+        "title": "【哪吒之魔童闹海】一口气看完！159亿票房到底值不值？！",
+        "description": "-, 视频播放量 1292338、弹幕量 2286、点赞数 28125、投硬币枚数 1725、收藏人数 34237、转发人数 499, 视频作者 爱做梦の小谭, 作者简介 一口气动漫解说系列在收藏夹喔～，相关视频：【哪吒之魔童闹海】打破枷锁，扭转乾坤！踏风火赴热血之战！，《免费看哪吒二》，哪吒之魔童闹海2，不管你看没看过《哪吒2》 都要知道这些！ #哪吒之魔童闹海 #哪吒之魔童降世 #评论区看正片，哪吒完整版在线观看，哪吒2熬闰的故事不简单",
+        "video_url": "https://www.bilibili.com/video/BV1EXtTzMEtW",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "271825048288",
+            "author": "泠漪li",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 485,
+            "comment_time": "2025-08-08 19:58:44",
+            "content": "我觉得人要有自己的思维想法不能被带节奏，反正我觉得哪吒2挺好看的，票价很值",
+            "sentiment_score": 0.9837
+          },
+          {
+            "comment_id": "270501344529",
+            "author": "悠悠之口INS",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 163,
+            "comment_time": "2025-08-08 08:51:17",
+            "content": "我就说一点，这电影在电影院看完之后浑身有劲[打call]感觉心情特别好~整个片子基调其实是积极向上的！第三部快点抬上来！",
+            "sentiment_score": 0.3843
+          },
+          {
+            "comment_id": "270381672225",
+            "author": "冥欢欢",
+            "user_level": 2,
+            "ip_location": "未知",
+            "like_count": 131,
+            "comment_time": "2025-08-07 10:14:47",
+            "content": "“娘……永远……爱……”[大哭][大哭]",
+            "sentiment_score": 0.9946
+          },
+          {
+            "comment_id": "270620138481",
+            "author": "鸽子酱jpg",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 113,
+            "comment_time": "2025-08-09 03:27:52",
+            "content": "剧情的处理手法太高明了，被剧透完了在电影院还是很震撼",
+            "sentiment_score": 0.9557
+          },
+          {
+            "comment_id": "271978351936",
+            "author": "Re_沐晞",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 99,
+            "comment_time": "2025-08-09 22:56:47",
+            "content": "到底为啥天天问哪吒值不值一百多亿票房啊？\n上映前都说是最强春节档；上映当天哪吒好评如潮，刷爆朋友圈（我就是被朋友推荐第二天去看的）；上映第三天，哪吒单人票房6亿多，第四天7亿多，第五、六、七天连续破8亿，仅仅一周总票房就达到48亿多，这不是因为好看，能是因为啥？它甚至只是上映第17天，票房就破了百亿，所以可以说哪吒后续的一些票房有媒体宣传的助力，但要说这百亿票房都是营销出来的，看看哪吒达成百亿的时间和速度，那真的是只有人云亦云的傻子才会这样觉得[笑哭]",
+            "sentiment_score": 0.9263
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      },
+      {
+        "bvid": "BV19TbtzpEAo",
+        "video_index": 2,
+        "title": "92分钟，深度带你全面了解《哪吒2魔童闹海》的全部剧情 #哪吒2 #哪吒#哪吒之魔童闹海 #国产动画",
+        "description": "92分钟，深度带你全面了解《哪吒2魔童闹海》的全部剧情 #哪吒2 #哪吒#哪吒之魔童闹海 #国产动画, 视频播放量 699610、弹幕量 103、点赞数 20838、投硬币枚数 1047、收藏人数 25299、转发人数 56, 视频作者 淡然电影, 作者简介 拜师学解说（本人）：『DanRan588588』\n星图合作➕V：『DanRan599599』(注明来意），相关视频：《免费看哪吒二》，【哪吒之魔童闹海】打破枷锁，扭转乾坤！踏风火赴热血之战！，“哪吒痛扁无量仙翁”，哪吒之魔童闹海2，哪吒怒了破鼎痛打无量仙翁，哪吒春运也得过安检！电影《哪吒之魔童闹海》新年短片！",
+        "video_url": "https://www.bilibili.com/video/BV19TbtzpEAo",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "271526985345",
+            "author": "李兴谕真名",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 15,
+            "comment_time": "2025-08-16 11:55:13",
+            "content": "上一秒气势汹汹这回小了“对吗，没什么是点个头理解不了的”",
+            "sentiment_score": 0.5815
+          },
+          {
+            "comment_id": "272929017536",
+            "author": "哔哩哔哩放映员",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 3,
+            "comment_time": "2025-08-17 11:22:03",
+            "content": "电影正片指路：【https://www.bilibili.com/bangumi/play/ss48416?comment_type=auto&comment_mid=207539637&comment_avid=115036353729070】，跟UP主一起看电影，搭配深度解说、彩蛋解析，N刷正片！",
+            "sentiment_score": 0.9734
+          },
+          {
+            "comment_id": "286012003264",
+            "author": "mealeu",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 1,
+            "comment_time": "2025-12-21 12:49:51",
+            "content": "冷静",
+            "sentiment_score": 0.9091
+          },
+          {
+            "comment_id": "285148904225",
+            "author": "羽裪",
+            "user_level": 3,
+            "ip_location": "未知",
+            "like_count": 0,
+            "comment_time": "2026-01-01 22:09:19",
+            "content": "https://cdn7.ryplay7.com/20250731/14866_22b3e0c9/index.m3u8在线观看哪吒2",
+            "sentiment_score": 0.3547
+          },
+          {
+            "comment_id": "285147802401",
+            "author": "羽裪",
+            "user_level": 3,
+            "ip_location": "未知",
+            "like_count": 0,
+            "comment_time": "2026-01-01 21:59:22",
+            "content": "https://cdn7.ryplay7.com/20250731/14866_22b3e0c9/index.m3u8在线观看哪吒2",
+            "sentiment_score": 0.3547
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      }
+    ]
+  },
+  "长安三万里": {
+    "movie_name": "长安三万里",
+    "kmeans_representative_10": [
+      {
+        "table": "short_comments",
+        "comment_id": "3844073536",
+        "author": "momo",
+        "rating": 5,
+        "votes": 20196,
+        "comment_time": null,
+        "content": "片子很长，长到将近三个小时，长到身边有小朋友已经坐不住了，片子很短，短到王维张旭李龟年也只能匆匆一瞥，短到装不下李白高适以及盛唐灿烂的几十年，前半场鲜衣怒马少年郎与烈火烹油极尽繁华的盛唐，后半场前途困窘的中年人和高楼倾覆满目疮痍的河山，将进酒把片子推上的貌似是高潮，更是无限悲凉，好在悲凉后是两岸猿声啼不住，轻舟已过万重山",
+        "sentiment_score": 1.0,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3845436978",
+        "author": "不喝奶茶了",
+        "rating": 5,
+        "votes": 15592,
+        "comment_time": null,
+        "content": "终于懂了“表达了作者的思乡之情”“表达了作者怀才不遇之情”不是简单的一个答案",
+        "sentiment_score": 0.9517,
+        "cluster_id": 16
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3844642525",
+        "author": "苍月落西林",
+        "rating": 4,
+        "votes": 14189,
+        "comment_time": null,
+        "content": "那些年少时囫囵吞下的词句，却在某时某刻击中了你。",
+        "sentiment_score": 0.9824,
+        "cluster_id": 16
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3844835308",
+        "author": "莫非雨",
+        "rating": 3,
+        "votes": 12695,
+        "comment_time": null,
+        "content": "高适像李白放在老家的糟糠妻。",
+        "sentiment_score": 0.6127,
+        "cluster_id": 3
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3837944395",
+        "author": "壹安²",
+        "rating": 5,
+        "votes": 11828,
+        "comment_time": null,
+        "content": "国漫早该作这一曲绚烂诗篇，且《将进酒》一节，就满足了我对盛唐“浪漫主义”的全部幻想。",
+        "sentiment_score": 0.9999,
+        "cluster_id": 16
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3653027859",
+        "author": "一排忧郁的牙齿",
+        "rating": 3,
+        "votes": 11228,
+        "comment_time": null,
+        "content": "不适合12岁以下类人观看，理由如下:\n1想象力丰富，墓前祭酒，指酒为尿；几人喝醉躺在地上，说人死了；李白大笑时大喊“跟疯子一样”。\n2热心，帮电影人物对诗、跟作者本人抢着背诗。\n3勤劳，随机挑选幸运观众提供背部按摩服务。\n4专注不足但精力旺盛，电影时长过长，注意力被榨干，于是后半截开始聊天、跑来跑去、玩游戏、大喊大叫。\n5不吝夸赞，每到炫酷镜头就是“好6啊”、“牛b”。\n以下为影评:\n略流水账，后半段比前半段好看，画面可以。几处伏笔收的不错，人物塑造有。\n李白为谪仙人，高适为世间人。再多虚华在高适眼里始终是浮光掠影，然其被世事压制半生却不曾任命运裹挟，终大器晚成。\n以下为吐槽:\n人腿那么短，为啥马腿也那么短？！\n抢舞姬那段不适，把人当个物件。\n入赘把你委屈的，利用老婆求功名，你好清高好主贵？",
+        "sentiment_score": 1.0,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3844169264",
+        "author": "Fahrenheit451",
+        "rating": 3,
+        "votes": 9926,
+        "comment_time": null,
+        "content": "如果你不知道怎么写作文，就多引用名人名言，电影把这一得分技巧体现的淋漓尽致。",
+        "sentiment_score": 0.9941,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3651987585",
+        "author": "早日退休瑾朵朵",
+        "rating": 5,
+        "votes": 8212,
+        "comment_time": null,
+        "content": "高适的形象塑造的非常稳，半生不顺不自弃，掌权得势不欺人，处置站错队的老友忠义两全，在权利斗争的漩涡全身而退，追光这次用心写剧本了（但他家可以做的更好，光膀子摔跤一次就够够的了，究竟是谁想看两个小老头端着啤酒肚玩相扑？全员小短腿怎么回事？",
+        "sentiment_score": 0.9974,
+        "cluster_id": 15
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3844820481",
+        "author": "落雪候鸟",
+        "rating": 5,
+        "votes": 7026,
+        "comment_time": null,
+        "content": "我们都是高适，天资平庸，相貌一般，无过人之才，学习也努力但成效不大，在人群里永远是默默无闻的角色，我们都爱李白，他们是天才，毫不费力就让我们无法企及，衣袖轻拂便风华绝代，绣口一吐就是半个盛唐，我们只能轻叹一声，收起艳羡之心，压住青云之志，清修于梁园，静等内心锦绣喷薄而出的那一刻。我觉得这个电影主角不是李白，不是三万里长安，而是高适，一个天资最平庸的人做到了诗人最高的功业，但却普通人能达到之处，而李白、杜甫、王维，他们是耀眼的星辰，让我们赞叹宇宙的广阔无穷。",
+        "sentiment_score": 1.0,
+        "cluster_id": 2
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "3843855225",
+        "author": "自来卷momo",
+        "rating": 5,
+        "votes": 6934,
+        "comment_time": null,
+        "content": "讲高适，讲李白，讲壮志难酬，讲家国情怀，更讲大唐陨落。\r（i人和e人数十年的友谊真的很好磕）",
+        "sentiment_score": 1.0,
+        "cluster_id": 3
+      }
+    ],
+    "star_rating_representative_25": {
+      "1_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "3843462115",
+          "author": "嘟嘟熊之父",
+          "rating": 1,
+          "votes": 5361,
+          "comment_time": null,
+          "content": "难看的要命，混乱的叙事系统，时而像重温五年高考三年模拟的青春期噩梦，时而像身处商务饭局被迫忍受中年男酒足饭饱后的吹捧说教，中间还穿插着黑皮体育土狗Vs文艺浪荡奶狗的擦边同人文，人物单一的性格面向被翻来覆去划重点，构成空洞的宏大叙事，令人呵欠连天坐立难安。",
+          "sentiment_score": 1.0,
+          "cluster_id": 16
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3837889244",
+          "author": "张咏轩Wayne®",
+          "rating": 1,
+          "votes": 1324,
+          "comment_time": null,
+          "content": "近三小时讲了个单薄又流水账的废话文学，小学生看图编故事都比这刻板印象来的灵动且活泼，叙事推进依托ppt集锦，个人命运与山河破碎全靠一张嘴，160分钟交出拧巴又干瘪的地摊传奇，只有后10分钟的瓮中捉鳖围剿战才贴合主题。电影除高适外都是过眼云烟的角色存在，人物塑造分崩离析，大唐盛世迷离在杯酒之间，时间线推移生硬突兀，高适李白的友情刻画也稀松平常，吟诗作对只停留在浅显的表达上，烂酒鬼的癫狂掩盖了文人气质的潇洒，所有情绪故作一堆撒手挥向观众，破碎又煎熬的观影感受，一直让人掐表倒数的工业污染，利用零散的情感来佯装不羁与辽阔，操弄家国情怀来诉诸愁绪与高远，全片处处充斥着洋洋洒洒的假大空愚昧，文人之间的商业互吹酿成情比金坚的基情相依，这样七零八落的冗长文本，这样乏善可陈的后期制作，让所有的期待都扑了个空。",
+          "sentiment_score": 1.0,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3846080926",
+          "author": "柠檬草松子糖",
+          "rating": 1,
+          "votes": 1249,
+          "comment_time": null,
+          "content": "将进酒这么天才的东西，你们配画面配点银河和鲸鱼…..",
+          "sentiment_score": 0.9708,
+          "cluster_id": 0
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3848770188",
+          "author": "落叶的轨迹",
+          "rating": 1,
+          "votes": 705,
+          "comment_time": null,
+          "content": "希望追光可以明白一个事实，牛逼的是一千多年前的那个时代和那群人，而不是你这部将近三个小时，也不知道到底讲了个什么的片子。一言不合就背诗，但几乎没有一句诗与剧情贴合，《全唐诗》四万八千首，射程竟然没有离开“中小学必备古诗词”。除了小镇做题家高适和街溜子李白外，所有伟大的诗人都沦为背景板，但即使这样，看完以后对高、李的了解，也并没有比百度百科多一些。",
+          "sentiment_score": 1.0,
+          "cluster_id": 16
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844078420",
+          "author": "芝士汉堡.",
+          "rating": 1,
+          "votes": 681,
+          "comment_time": null,
+          "content": "这哪里是大唐盛景长安三万里，这分明是要死不活念诗给你听，画面没得还要诗人一一报下菜名，生怕哪个没被cue到，以高适为核心展开使得表达也过于微妙了，流水账般三小时多少有些坐牢了，还是让这些人物留存梦乡别再叨扰了……",
+          "sentiment_score": 1.0,
+          "cluster_id": 16
+        }
+      ],
+      "2_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "3834959702",
+          "author": "印第安斑鸠",
+          "rating": 2,
+          "votes": 2722,
+          "comment_time": null,
+          "content": "看的点映，空镜画面和水墨画是美的，人物建模丑丑的。叙事节奏有问题，后半段的高光挽回不了前半段的颓势。如果追光想要做弘扬中国传统文化之美的“史诗”类作品，那还是建议创作要依据历史事实。毕竟整部电影看下来实在是有一种“王安石邀请苏轼洗澡”的荒谬感。杜子美天宝元年就能成为李太白的座上宾酒友真的看得人一阵恍惚（毕竟李杜这两位大诗人初次相遇于李白被赐金放还的天宝三年）。本来哥舒翰那段还是看得我挺感动的，结果看到了有科普说哥舒翰是降敌了的（正确与否可以自查），我顿时就😅。只能说，要开发“新文化”系列，就请编剧不要再这样自以为是，请一位文学顾问和历史顾问也不是什么难事。最后，我对国漫能崛起也是报有乐观态度的，但所谓的“崛起”如若要放弃真正的优秀传统文化而极力展现历史虚无主义的话，那还是算了比较好。",
+          "sentiment_score": 1.0,
+          "cluster_id": 13
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844698898",
+          "author": "根",
+          "rating": 2,
+          "votes": 2474,
+          "comment_time": null,
+          "content": "想拍 nobody gives a shit 的爱国诗人高适就拍你的爱国诗人去呗，需要把李白塑造成这可悲样来给你高适垫脚吗？我能理解表现传奇人物“凡人化”的一面，但中国人拢共就这么一个象征自由与浪漫的偶像，就这都要推倒啊？",
+          "sentiment_score": 1.0,
+          "cluster_id": 18
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844212395",
+          "author": "朝暮雪",
+          "rating": 2,
+          "votes": 2363,
+          "comment_time": null,
+          "content": "李白都不用修仙了，看了这部电影就会被你们气活：把我的传奇人生拍得这么枯燥沉闷无聊就算了，还把我堂堂超然脱俗的诗仙拍成了一个眼高手低的废物，没有真本事，只知道怨天尤人。\n觉得自己天下第一，所有人都是有眼无珠，所有人都不懂我……我什么时候是这种人了？\n我很担心中小学生看了这部电影后不再喜欢我了。",
+          "sentiment_score": 0.9996,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3839631284",
+          "author": "LL042100tyuiop",
+          "rating": 2,
+          "votes": 1639,
+          "comment_time": null,
+          "content": "别看！信我！三小时起码煎熬两小时！别拿什么没文化、不了解历史、什么类纪录片风格说事；本人历史爱好者，好的纪录片也不这样，别碰瓷纪录片！\r\r剧情：毫无故事性可言，低质量的流水账，平淡如水。人物：除了大男主高适，其他人物塑造一言难尽，扁平片面肤浅且突兀，80%跟剧情无关。画面：人物和动物建模毫无审美（除了开篇的那只鹰），不够精细，特效一般，比不上前作。\r\r难看就是难看，扯再多花里胡哨、标榜立意高深，也是难看！主创们初衷也许是好的，但奈何能力有限，作为电影，很失败。\r\r2号下午看的点映，虽然现在还不能显示打分，但先放个评论，能劝一个是一个吧。两星只给中国历史和大唐文化，跟本片无关。",
+          "sentiment_score": 0.9883,
+          "cluster_id": 10
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844181930",
+          "author": "马掰掰",
+          "rating": 2,
+          "votes": 1300,
+          "comment_time": null,
+          "content": "爱国主义诗人高适的故事，李白只是陪衬。疯疯癫癫的李白最后还非常落魄，而高适成了那拨诗人里最有功绩的。李白混不下去想去当赘婿，问了两个人意见，孟浩然说：“当。”高适说：“愧对列祖列宗。”确实就是不在一个层次，李白是仙人，高适是个直男癌，这个电影最不适的感受就是你不得不听这个自称是李白最好朋友的爱国主义诗人、直男癌高适给你介绍李白是个什么人。",
+          "sentiment_score": 0.9992,
+          "cluster_id": 3
+        }
+      ],
+      "3_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "3844835308",
+          "author": "莫非雨",
+          "rating": 3,
+          "votes": 12695,
+          "comment_time": null,
+          "content": "高适像李白放在老家的糟糠妻。",
+          "sentiment_score": 0.6127,
+          "cluster_id": 3
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3653027859",
+          "author": "一排忧郁的牙齿",
+          "rating": 3,
+          "votes": 11228,
+          "comment_time": null,
+          "content": "不适合12岁以下类人观看，理由如下:\n1想象力丰富，墓前祭酒，指酒为尿；几人喝醉躺在地上，说人死了；李白大笑时大喊“跟疯子一样”。\n2热心，帮电影人物对诗、跟作者本人抢着背诗。\n3勤劳，随机挑选幸运观众提供背部按摩服务。\n4专注不足但精力旺盛，电影时长过长，注意力被榨干，于是后半截开始聊天、跑来跑去、玩游戏、大喊大叫。\n5不吝夸赞，每到炫酷镜头就是“好6啊”、“牛b”。\n以下为影评:\n略流水账，后半段比前半段好看，画面可以。几处伏笔收的不错，人物塑造有。\n李白为谪仙人，高适为世间人。再多虚华在高适眼里始终是浮光掠影，然其被世事压制半生却不曾任命运裹挟，终大器晚成。\n以下为吐槽:\n人腿那么短，为啥马腿也那么短？！\n抢舞姬那段不适，把人当个物件。\n入赘把你委屈的，利用老婆求功名，你好清高好主贵？",
+          "sentiment_score": 1.0,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844169264",
+          "author": "Fahrenheit451",
+          "rating": 3,
+          "votes": 9926,
+          "comment_time": null,
+          "content": "如果你不知道怎么写作文，就多引用名人名言，电影把这一得分技巧体现的淋漓尽致。",
+          "sentiment_score": 0.9941,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3845762338",
+          "author": "安妮海明威",
+          "rating": 3,
+          "votes": 5784,
+          "comment_time": null,
+          "content": "李白是豪爽，不是郑爽啊😖",
+          "sentiment_score": 0.3893,
+          "cluster_id": 3
+        },
+        {
+          "table": "long_reviews",
+          "comment_id": "15270464",
+          "author": "PHY",
+          "rating": 3,
+          "votes": 2788,
+          "comment_time": "2023-07-03 00:35:29",
+          "content": "看「长安三万里」之前没注意这片子有将近三个小时，进场就猛灌了一瓶水……看到最后已经达到我生理心理极限了…… 我几乎可以肯定我周围的人也快到心理极限了。左边一对情侣看到两个小时就走了，前面一位女士看到一个小时就开始边看边查资料…… 美术能过关，故事很中空。演了...",
+          "sentiment_score": 0.6969,
+          "cluster_id": 15
+        }
+      ],
+      "4_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "3844642525",
+          "author": "苍月落西林",
+          "rating": 4,
+          "votes": 14189,
+          "comment_time": null,
+          "content": "那些年少时囫囵吞下的词句，却在某时某刻击中了你。",
+          "sentiment_score": 0.9824,
+          "cluster_id": 16
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3837792478",
+          "author": "亵渎电影",
+          "rating": 4,
+          "votes": 5994,
+          "comment_time": null,
+          "content": "国内的动画电影一直在探索自己的风格，这几年已经在中国风的传统美学上做出了中国特色，而《长安三万里》不仅在美学方面做了突破，剧本风格方面也开辟出一种不一样的中国叙事。它的叙事像是展开了一条长长的历史画卷，用传统故事片的方式，不疾不徐地娓娓道来。不搞那些乱七八糟的类型片段子，就是专注于讲一个故事。故事主线是高适和李白长达一生的友情，以他俩为圆心，辐射出一众同一时期的文人墨客，勾出了大唐盛世的另一番景象。大唐盛世背后这一群报国无门、郁郁不得志的年轻人，用两个半小时道尽人世沧桑人情冷暖。安史之乱之后，乱世带来了报国和晋升的机会，却也让这一代人中的大多数都葬送了性命。长安三万里，竟然是这样的长安！",
+          "sentiment_score": 1.0,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3837594116",
+          "author": "Cealar",
+          "rating": 4,
+          "votes": 3942,
+          "comment_time": null,
+          "content": "看了点映。长安三万里这一名字虽豪迈，却大篇幅都是讲述诗人们的怀才不遇，王朝的危亡衰落。希望家长谨慎带孩子来，六七岁的孩子还是很难懂得影片的历史背景与精神内涵。影片可能对大部分普通人稍显乏味，很多成年观众都玩起了手机，大家谨慎观看。影厅内孩子朗诵诗篇的声音让我有些感动，希望这部影片能为他们埋下中国文化与诗词的种子吧！大中华便是我们的长安，诗词与中华文化便是华人一生的三万里长路。",
+          "sentiment_score": 1.0,
+          "cluster_id": 10
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844501968",
+          "author": "缺觉党资深党圆",
+          "rating": 4,
+          "votes": 2984,
+          "comment_time": null,
+          "content": "小杜甫好可爱啊，想到那么天真烂漫的小子美后面写出“安得广厦千万间，大庇天下寒士俱欢颜”，教科书上说的悲凉真真切切感受到了",
+          "sentiment_score": 1.0,
+          "cluster_id": 17
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844112184",
+          "author": "姜涩琪开得胜",
+          "rating": 4,
+          "votes": 2798,
+          "comment_time": null,
+          "content": "希望所有父母都能知道 不是动画片就适合小孩子看 尤其是三个小时的动画",
+          "sentiment_score": 0.9816,
+          "cluster_id": 5
+        }
+      ],
+      "5_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "3844073536",
+          "author": "momo",
+          "rating": 5,
+          "votes": 20196,
+          "comment_time": null,
+          "content": "片子很长，长到将近三个小时，长到身边有小朋友已经坐不住了，片子很短，短到王维张旭李龟年也只能匆匆一瞥，短到装不下李白高适以及盛唐灿烂的几十年，前半场鲜衣怒马少年郎与烈火烹油极尽繁华的盛唐，后半场前途困窘的中年人和高楼倾覆满目疮痍的河山，将进酒把片子推上的貌似是高潮，更是无限悲凉，好在悲凉后是两岸猿声啼不住，轻舟已过万重山",
+          "sentiment_score": 1.0,
+          "cluster_id": 2
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3845436978",
+          "author": "不喝奶茶了",
+          "rating": 5,
+          "votes": 15592,
+          "comment_time": null,
+          "content": "终于懂了“表达了作者的思乡之情”“表达了作者怀才不遇之情”不是简单的一个答案",
+          "sentiment_score": 0.9517,
+          "cluster_id": 16
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3837944395",
+          "author": "壹安²",
+          "rating": 5,
+          "votes": 11828,
+          "comment_time": null,
+          "content": "国漫早该作这一曲绚烂诗篇，且《将进酒》一节，就满足了我对盛唐“浪漫主义”的全部幻想。",
+          "sentiment_score": 0.9999,
+          "cluster_id": 16
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3651987585",
+          "author": "早日退休瑾朵朵",
+          "rating": 5,
+          "votes": 8212,
+          "comment_time": null,
+          "content": "高适的形象塑造的非常稳，半生不顺不自弃，掌权得势不欺人，处置站错队的老友忠义两全，在权利斗争的漩涡全身而退，追光这次用心写剧本了（但他家可以做的更好，光膀子摔跤一次就够够的了，究竟是谁想看两个小老头端着啤酒肚玩相扑？全员小短腿怎么回事？",
+          "sentiment_score": 0.9974,
+          "cluster_id": 15
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "3844820481",
+          "author": "落雪候鸟",
+          "rating": 5,
+          "votes": 7026,
+          "comment_time": null,
+          "content": "我们都是高适，天资平庸，相貌一般，无过人之才，学习也努力但成效不大，在人群里永远是默默无闻的角色，我们都爱李白，他们是天才，毫不费力就让我们无法企及，衣袖轻拂便风华绝代，绣口一吐就是半个盛唐，我们只能轻叹一声，收起艳羡之心，压住青云之志，清修于梁园，静等内心锦绣喷薄而出的那一刻。我觉得这个电影主角不是李白，不是三万里长安，而是高适，一个天资最平庸的人做到了诗人最高的功业，但却普通人能达到之处，而李白、杜甫、王维，他们是耀眼的星辰，让我们赞叹宇宙的广阔无穷。",
+          "sentiment_score": 1.0,
+          "cluster_id": 2
+        }
+      ]
+    },
+    "bilibili_composite_reviews": [
+      {
+        "bvid": "BV1Xx4y1d7CC",
+        "video_index": 1,
+        "title": "26万人打出8.2分，这部电影凭什么叫好又叫座？【长安三万里】",
+        "description": "长安是理想，三万里是与理想的距离。因为诗在，文化在，精神在，中华就在！如果你也喜欢的话，欢迎点赞三连，把它安利给更多的人！当然也可以顺便关注我一下，我们一起去寻觅自己的“长安”。前路漫，祝你心中的一团锦绣，终有脱口而出的一日。回头看，也愿你“轻舟已过万重山”！, 视频播放量 3746638、弹幕量 6962、点赞数 262659、投硬币枚数 117124、收藏人数 53101、转发人数 32081, 视频作者 三代鹿人, 作者简介 合作请联系Q: 3614483160 / 祖上三代，都是路人。，相关视频：《长安三万里》全52首古诗，建议收藏！，没有一个成年人能笑着走出《长安三万里》，我敢说，90%的国人根本不了解李白，“绣口一吐便是半个盛唐”，一口气看完李白一生，大唐有你才真的了不起，《长安三万里》正片古诗「纯享版」",
+        "video_url": "https://www.bilibili.com/video/BV1Xx4y1d7CC",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "174699583264",
+            "author": "开心的王王",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 38349,
+            "comment_time": "2023-07-13 10:56:54",
+            "content": "一个让我震撼的地方是，书里写的他们都是同时代诗人，可是我看到他们呼朋唤友，饮酒作诗的时候，真的很震撼，有那种，从前我知道的那一颗颗明亮的星，突然在盛唐长安的夜空里连接一片闪烁起来，我才真正明白了什么是盛唐",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "174699717824",
+            "author": "开心的王王",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 16686,
+            "comment_time": "2023-07-13 10:57:20",
+            "content": "只想说这个李白刻画的太到位了，李白从来不是什么圣人，甚至思想和眼界都很普通，他是之所以中国千年文化最璀璨的一颗星，是他那代表着不屈不挠的乐观旷达，一生不得志但是一生都是那么浪漫，暮年被流放还能写出千里江陵一日还的豪迈气魄才是被追捧千年之所在。\n故事性，情节性向来不是追光所长，那索性平铺直叙，用一个客观的角度叙述大唐四十年代文化历史，不去定义，不去说教",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "174696926992",
+            "author": "ataxi挥",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 11672,
+            "comment_time": "2023-07-13 10:38:25",
+            "content": "电影院里很多家长带着孩子看，一开始我还怕孩子会吵闹，谁想到整场都很安静，偶尔有家长问孩子一些古诗和人物。忽然觉得这样的一部电影能让以后的孩子在童年就感受到中国古诗的浪漫，是非常有意义的。",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "174695780288",
+            "author": "阿列克谢的悲惨童年",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 10994,
+            "comment_time": "2023-07-13 10:29:51",
+            "content": "在快节奏，商业化的当下，追光在前几部作品票房并不算很好的境遇下，仍旧履行一年一部的约定，仍旧愿意用近三个小时去娓娓道来我们的历史，我们的文化，我们的长安！而不是继续做像青白蛇那样的大IP，而是冒着风险开辟了一个全新的系列“新文化”。我们都没有资格去怒喷追光，因为除了这家公司，没有人再会做这样的题材。我也做不了什么，已经买票支持，祝大麦吧。",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "174699664736",
+            "author": "七左星",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 8577,
+            "comment_time": "2023-07-13 10:57:11",
+            "content": "不知道你们有没有发现，这个长安三万里，比海底多一万里[tv_目瞪口呆]",
+            "sentiment_score": 0.889
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      },
+      {
+        "bvid": "BV1DM411d7Ga",
+        "video_index": 2,
+        "title": "【万字解析】《长安三万里》李白放浪形骸下，被嫌弃的一生。一句“轻舟已过万重山”让多少人泪目",
+        "description": "-, 视频播放量 3794579、弹幕量 1681、点赞数 24009、投硬币枚数 11784、收藏人数 43733、转发人数 1755, 视频作者 百晓生一请勿催更, 作者简介 看电影可以改变人生——看我  可以改变你看过的电影吟游电影诗人  百晓生，相关视频：高分动漫《寻梦环游记》死亡并不是结束，被遗忘才是彻底的消亡，被严重低估的电影《赤道》片名被忽略的五重含义，东北亚攻守大戏，万字解析《海上钢琴师》此生必看电影，15万人给出9.3的高分，周星驰《九品芝麻官》线索细思极恐，独立视角解读晚清官场现形记，深度解读《无双》近年最佳“港片”，细节佐证还原故事真相，追光十年打磨，愿你心中的锦绣，终有脱口而出的一日",
+        "video_url": "https://www.bilibili.com/video/BV1DM411d7Ga",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "197340048208",
+            "author": "故人抱剑去斩尽春风归",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 850,
+            "comment_time": "2023-12-06 03:06:15",
+            "content": "2023年 我唯一看了两遍的一部电影… 我在国外呆了十几年了。 我有时候发深井冰在那边抄诗念词，教牙牙学语的儿子背黄鹤楼鹳雀楼。 \n\n周围华人包括我老婆就问我你弄这些东西有什么用、有时间不如多背背英文。   \n\n用现代科学对人类的的组成分进行解析的话。 人的构成为五部分：intellectual, emotional, physical, social and spiritual。  \n\n而夫天地者万物之逆旅，夫光阴者百代之过客。 芸芸众生、皆有选择。 人生就是一场一场的刻舟求剑、刻痕是经验和经历、剑是理想和目标、河流是光阴。 \n\n船就是Spiritual、是长安。 长安应该在那里。\n\n我两个儿子可能也会很辛苦… 起码他们也要会念会背。",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "197319027072",
+            "author": "很屑的七星",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 645,
+            "comment_time": "2023-12-05 23:09:17",
+            "content": "原本以为是烂片的，没去看，后来在学校晚自习放了，真的绝了，刚看完就学将进酒，马上又要学燕歌行了，真的感慨万千\n这样的好电影请给我多来一点！",
+            "sentiment_score": 0.9554
+          },
+          {
+            "comment_id": "197303060096",
+            "author": "汉人救星-吴三桂",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 552,
+            "comment_time": "2023-12-05 21:22:25",
+            "content": "上学的时候读将进酒只觉得李白狂傲洒脱，现在看完电影读将进酒才发现字字句句都是李白落寞不甘。二十岁的人和年近半百的人说“天生我材必有用”同一句话却是完全不同的感受。《将进酒》在我心里一下子就超越《水调歌头》了，写得太神了",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "197471616416",
+            "author": "Leon_褚融",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 361,
+            "comment_time": "2023-12-07 01:09:27",
+            "content": "仔细体会，李白最真实的笑容，只有在见到高三十五的时候。。其他时间，他都是放声大笑，来掩饰内心的痛楚吧。。。杜甫小时候说的那句话点明了：写诗我到是会一点，但是，是个人都会写诗啊。。。",
+            "sentiment_score": 0.9999
+          },
+          {
+            "comment_id": "197327813184",
+            "author": "将死老猫",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 312,
+            "comment_time": "2023-12-06 00:10:45",
+            "content": "我跟一个朋友去看的，我们厅里人不算多，的确多是家长带孩子来的，电影过程中我就已经听到周围有大人或孩子说枯燥说看不懂，电影结束后灯亮了大家起身时，前面几排的一个爸爸说了一句，这不就语文课么。我感觉这一屋子人其实也是所有观影人的一个缩影，有些人或凑热闹或打算带孩来受熏陶，但通篇看下来，自己也没看懂，而这其中有的人虽然自己没看懂，但会问问孩子看没看懂，有没有什么感悟；另一部分人，自己没看懂，就会把诸如“这不就语文课吗”“啥意思啊没看懂”“没劲我都看困了”在孩子面前表达出来，这多少会对孩子的思考产生负面影响。\n还有一部分人，就有点类似李白高适第一次到黄鹤楼，二人喝得大醉，李白打开阳台门，看着外面的景色诗性大起，片刻间便在心中写好了一首诗（虽然上楼看了别人的诗之后瞬间自愧不如了），而高适，站在栅栏前看着远处美景，张着嘴说不出话，一种想说什么单不知道该说什么的情绪，这边是另一部分观众看完电影后的表现，心中有所想所悟甚至有所感动，想表达出来但是找不到相应的词汇，就好比网上那句老话“奈何本人没文化，一局卧槽行天下”。而最后一类人，他们是真的感悟到了什么，并且能表达出来能与他人分享出自己的感悟，我觉得这类人应该是相对较少的。看完电影后的一段时间，B站疯狂给我推电影相关的解析吐槽视频，我注意到其中很多视频都提到一个话题“李白在这部电影是否被丑化了”，我个人认为，这不电影想表达的应该不是李白这个人的生平事迹，更多的是想传达某种思想某种心态，但到底要传达什么，我说不出来，因为我自己就是我所说的第二类人，仿佛有所感悟但是说不出，将进酒那段看的热泪盈眶，心中某种说不清的情感仿佛要喷薄而出，但是因为自己都搞不清内心里翻涌的情感是什么，其自然也无法向外喷薄。我在幼儿园工作，是个坐办公室的，单位里很多老师也带自家的孩子去看了，绝大多数老师都表示看不懂，只感觉像是回到了学生时期上语文课，而我因为职务原因，全园教职工的档案都归我管，这些老师的学历普遍不低，甚至有几个博士，我只觉得悲哀，学历和文化程度已经不能对等了，而我本身就文化程度不高，我将来该怎么教育我的孩子呢，若干年后我带着我的孩子去看类似的电影，看完电影后我该如何在孩子面前怎样的感情呢。",
+            "sentiment_score": 1.0
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      }
+    ]
+  },
+  "浪浪山小妖怪": {
+    "movie_name": "浪浪山小妖怪",
+    "kmeans_representative_10": [
+      {
+        "table": "short_comments",
+        "comment_id": "4603442414",
+        "author": "小金",
+        "rating": 5,
+        "votes": 25665,
+        "comment_time": null,
+        "content": "社会的边角料，妈妈的小骄傲；\n取经的冒牌货，人生的真主角。",
+        "sentiment_score": 0.9995,
+        "cluster_id": 8
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4605747946",
+        "author": "英子yiyi",
+        "rating": 5,
+        "votes": 22807,
+        "comment_time": null,
+        "content": "四星半。总觉得最开始小寺庙的老方丈，大概是看穿了四只小妖的。施以饭食，赠以袈裟，佛渡众生，不分妖仙。",
+        "sentiment_score": 0.2137,
+        "cluster_id": 12
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4595842817",
+        "author": "标本师库特",
+        "rating": 5,
+        "votes": 20280,
+        "comment_time": null,
+        "content": "对我来说，最震撼的片段是决战之后的平静时刻，满身是伤的四人组陆续变回原形，小猪妖直到最后也还是没能说出自己的名字，依旧是无名之辈，没有得道成仙，更没有逆天改命。待野猪、蛤蟆、黄鼠狼、猩猩四散而去，太阳照常升起，一切平静得就像什么都没发生过。人们都说这个世界就是个巨大的草台班子，何必要认真呢？那九九八十一关的各路妖怪，说到底也不过是被神仙沿路安排的演员而已。但小妖怪们不同意，他们就偏偏愿意如此可可爱爱的、豁出命去认真一次。是不是小人物不重要，因为见证这一切的山与水都会记得，供奉着泥塑的村民也都会记得。",
+        "sentiment_score": 1.0,
+        "cluster_id": 19
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4604325285",
+        "author": "Hey Johnny",
+        "rating": 4,
+        "votes": 17784,
+        "comment_time": null,
+        "content": "不知道为啥看到话唠变得沉默有点儿莫名伤心…",
+        "sentiment_score": 0.0356,
+        "cluster_id": 8
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4604436894",
+        "author": "Sanliy",
+        "rating": 5,
+        "votes": 17722,
+        "comment_time": null,
+        "content": "最好的处理就是孙悟空没出来拯救他们。",
+        "sentiment_score": 0.5395,
+        "cluster_id": 12
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4603034458",
+        "author": "水色",
+        "rating": 5,
+        "votes": 14267,
+        "comment_time": null,
+        "content": "如果我还是个小孩，或许就不会像现在这样泪流满面",
+        "sentiment_score": 0.7882,
+        "cluster_id": 8
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4595528078",
+        "author": "壹安²",
+        "rating": 5,
+        "votes": 9977,
+        "comment_time": null,
+        "content": "太现实了，nobody拼尽一切还是比不过“关系户”。上美影归来，把神话故事拍出了他该有的獠牙尖刺。",
+        "sentiment_score": 0.9762,
+        "cluster_id": 14
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4518975094",
+        "author": "鱼栖沐",
+        "rating": 4,
+        "votes": 9441,
+        "comment_time": null,
+        "content": "“你们知道吗！我的儿子是个大英雄！从那无恶不作的大妖怪手里救下了十个孩子呐！这可是我儿子哟！”\n...\n“哎哎，快别说了妈！”",
+        "sentiment_score": 0.9999,
+        "cluster_id": 6
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4603363853",
+        "author": "小溪",
+        "rating": 5,
+        "votes": 7486,
+        "comment_time": null,
+        "content": "这片子最牛逼的地方是，讲清楚了：取经这种大事都是有背景的人去做的，那我们底层应该怎么活。",
+        "sentiment_score": 0.9978,
+        "cluster_id": 7
+      },
+      {
+        "table": "short_comments",
+        "comment_id": "4596073934",
+        "author": "水曰",
+        "rating": 4,
+        "votes": 6869,
+        "comment_time": null,
+        "content": "美术第一梯队，但当年独步天下的美影厂也难以复现其巅峰。表达的风格我喜欢，中式幽默无厘头，尤其是黄鼠狼和二狗的设计，太搞笑了。再说缺点，主题上有个问题就是用“做自己”的口号来代替“做正确的事”这个具体的表达。就像蛤蟆一开始自己的初心就是长生不老，而后面的转变怎么能用“做自己”而概括呢。决战前猩猩喊出的“我是齐天大圣”就是剧情转折的分水岭，之前是优秀的喜剧，之后是匹夫一怒的过燃，催动了本篇泪点燃点的高潮，也掩盖了上述的缺点。结尾弥勒属于美影厂的老传统主题了，也更加凸显了前面不可为而为之的可贵与无力，这样也让四个杂鱼干翻小boss的合理性得到解释。\n\nps：面对黄眉质问，野猪说“为了活出我喜欢的样子”，这就是败笔的集中体现，过于空洞的口号，过于正确的废话。",
+        "sentiment_score": 1.0,
+        "cluster_id": 14
+      }
+    ],
+    "star_rating_representative_25": {
+      "1_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4595835840",
+          "author": "UglyBerry",
+          "rating": 1,
+          "votes": 2436,
+          "comment_time": null,
+          "content": "它被喜欢是因为它的丧，它的无奈，它的筋疲力尽，它在时代大潮之中和大部分人一样渺小，它在一个故事不是主角，不是配角，是镜头拍过去可能都扫不到的一个什么东西，它没有光环，没有奇迹。而我们的创作者离观众太远了，与观众对它的理解相背离，当小猪妖也开始放大招，是剥夺了普通人的叙事空间，甚至是一种“情绪”挪用。",
+          "sentiment_score": 1.0,
+          "cluster_id": 11
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4603696707",
+          "author": "用户754219658",
+          "rating": 1,
+          "votes": 399,
+          "comment_time": null,
+          "content": "购票平台的宣传语：“中国动画，一定会赢。”\n赢谁啊？想学哪吒2这部烂片，裹挟民族情绪虚空索敌？",
+          "sentiment_score": 0.9996,
+          "cluster_id": 18
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4613792452",
+          "author": "愚公∞",
+          "rating": 1,
+          "votes": 200,
+          "comment_time": null,
+          "content": "取经不成，打回原形。",
+          "sentiment_score": 0.3111,
+          "cluster_id": 9
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4603940066",
+          "author": "在无人角落",
+          "rating": 1,
+          "votes": 120,
+          "comment_time": null,
+          "content": "非常无聊。我要看的是电影，不是段子。毫无戏剧张力，哗众取宠之物。\n都是技巧，毫无感情。",
+          "sentiment_score": 0.9536,
+          "cluster_id": 0
+        },
+        {
+          "table": "long_reviews",
+          "comment_id": "16966317",
+          "author": "吾翼若垂天之云",
+          "rating": 1,
+          "votes": 46,
+          "comment_time": "2025-08-14 09:47:41",
+          "content": "猪妈妈遇上离婚专家，这波宣发真是\"浪\"得飞起哦 笑死，刚看完，我宣布这是本年度最\"精分\"的动画电影——不是电影本身，而是它的宣发团队，简直可以去参加《最强大脑》了，毕竟正常人谁能想出请\"离婚专家\"傅首尔和\"离家出走达人\"苏敏来宣传一部主打家庭温情的动画？ 片方真是天...",
+          "sentiment_score": 1.0,
+          "cluster_id": 18
+        }
+      ],
+      "2_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4592336309",
+          "author": "小旗",
+          "rating": 2,
+          "votes": 1932,
+          "comment_time": null,
+          "content": "和很多短片改长片存在一样的问题，即保留了风格和特点却缺乏一个过硬文本来支撑，于是一方面对于角色喜剧特征和笑点的拿捏足够机灵，一方面却是保守陈旧的人设和故事，像容不得任何复杂性也不存在成长甚至没什么缺点的主人公，本身就不具备可信性只为串起情节和笑点而硬设定的取经主线，以及不知如何收尾而指向完全错误的第三幕：试问有任何观众会指望杂鱼四人组能打败黄眉怪吗？或者说这个任务需要他们来完成吗？于是为燃而燃的大招开挂在收获寥寥爽感的同时却损失了所有的共情力，之后更是一定要回到呼应短片结尾的皆大欢喜保命毫毛，甚至俗套的大棋论上，所以浪浪山这场取经梦不过是又一碗煲给打工人的心灵鸡汤，弥勒佛和大家开的又一个玩笑而已",
+          "sentiment_score": 1.0,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4602882945",
+          "author": "大魔王Zy",
+          "rating": 2,
+          "votes": 1039,
+          "comment_time": null,
+          "content": "悟空给毫毛个人感觉是个败笔，就像小人物挣扎活一辈子，最后还得靠“大人物”施舍。",
+          "sentiment_score": 0.9046,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4518914786",
+          "author": "一杯柠檬茶",
+          "rating": 2,
+          "votes": 898,
+          "comment_time": null,
+          "content": "叙事方式非常不适合电影，且镜头集在中近景，完全没有使用电影荧幕所需要的纵深感，如果是5~6集的tv版，应该会好一些。主线剧情也是比较片段式的，非常单薄，笑点也是零星分布，大部分的剧情节奏拖沓难忍。这种讲故事方式导致最后的“燃”点变得莫名其妙。可惜了这么好看的画风，以及“黄眉”确实很有“大妖怪”的感觉。#2025院线48，评分：5.5/10。",
+          "sentiment_score": 1.0,
+          "cluster_id": 4
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4603384246",
+          "author": "冰牛奶咖啡",
+          "rating": 2,
+          "votes": 559,
+          "comment_time": null,
+          "content": "失意落魄的中年男人直抒胸臆之作。。八月第一部片给我重击，我谢谢你",
+          "sentiment_score": 0.763,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4613185282",
+          "author": "王大盆",
+          "rating": 2,
+          "votes": 544,
+          "comment_time": null,
+          "content": "厌蠢症从头发作到尾，真的很想问一句“到底在燃什么？”，最后连反派都忍不住了问主角你们到底要干嘛？没有答案，喊着口号燃就完了。",
+          "sentiment_score": 0.8854,
+          "cluster_id": 13
+        }
+      ],
+      "3_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4593763303",
+          "author": "日灼",
+          "rating": 3,
+          "votes": 5348,
+          "comment_time": null,
+          "content": "吃点好的吧。原作里那种由内而外散发出的置身事外的轻盈气质没了。想起斯科塞斯说的：这就是现代系列电影的本质，市场调查、观众测试、审查、修改、翻新和再加工，直到它们可以被消费。当然完成度是有的，仅此而已。",
+          "sentiment_score": 0.994,
+          "cluster_id": 4
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4594448533",
+          "author": "查拉图斯特拉",
+          "rating": 3,
+          "votes": 4784,
+          "comment_time": null,
+          "content": "前半段四星，后半段三星。中国奇谭第一集给人的感觉是轻松、诙谐幽默，电影不知道编剧犯了啥毛病，硬要改成热血战斗桥段，让原本的基调变得割裂切突兀。作为小妖怪，观众本来只是想看到在西游背景下小人物有趣的一面，大概是受了哪吒影响…导演硬给几个人加了一段“逆天改命”的剧情，看得人好不舒服。取经人，修心才是正道，西游记克服八十一难改掉习气克服心魔，正好对应着几个小妖的善良，原作中最经典的亲情部分在这部电影也只是草草略过，最后喊口号兄弟情合体变身打boss让整部电影的水平掉了两个档次。",
+          "sentiment_score": 1.0,
+          "cluster_id": 5
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4594622403",
+          "author": "仲夏之门",
+          "rating": 3,
+          "votes": 1900,
+          "comment_time": null,
+          "content": "放大了短片的立意，“为什么取经的必须是唐僧师徒，不能是我们”，被正史遗忘的无名小卒也想上桌争口气，凡是这类“拥抱”草根阶层的创作，都可泛称为老中牛马特供的情绪性代餐，完成度放一边，起码在做些“哪吒”们所做不到的事。但原作本就过誉，只因走了取巧的踩点给分思路，才能掀起浩大的共鸣。电影版在各种人气IP开发中也算能打，绝非跟风讹钱之作，不过实在对固定化的叙事配方有点乏了，相似的职场穿越喜剧，情绪转折，和隔壁厅《长安的荔枝》像拿了同一套比稿方案。小猪妖以外的角色塑造基本不存在，反正到高潮都要合成大西瓜，跟白磷似的说燃就燃。不过结尾确实狡猾，应该能狠赚一波眼泪。土地庙是保命毫毛，也是对所有nobody释放出最慷慨的善意。",
+          "sentiment_score": 1.0,
+          "cluster_id": 5
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4609569903",
+          "author": "HOXTYK",
+          "rating": 3,
+          "votes": 1272,
+          "comment_time": null,
+          "content": "不是你们凭什么能打过黄眉啊？\n怎么其实还是有金手指啊？\n讲了半天nobody，结果你们也能打过黄眉，你们也能我命由我不由天也能逆天改命，你这到底是nobody还是三流网文男主龙傲天啊？",
+          "sentiment_score": 0.0023,
+          "cluster_id": 13
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4604787363",
+          "author": "不是枝裕和",
+          "rating": 3,
+          "votes": 1185,
+          "comment_time": null,
+          "content": "所有西游题材都变成了我命由我不由天，好没意思",
+          "sentiment_score": 0.2719,
+          "cluster_id": 0
+        }
+      ],
+      "4_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4604325285",
+          "author": "Hey Johnny",
+          "rating": 4,
+          "votes": 17784,
+          "comment_time": null,
+          "content": "不知道为啥看到话唠变得沉默有点儿莫名伤心…",
+          "sentiment_score": 0.0356,
+          "cluster_id": 8
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4518975094",
+          "author": "鱼栖沐",
+          "rating": 4,
+          "votes": 9441,
+          "comment_time": null,
+          "content": "“你们知道吗！我的儿子是个大英雄！从那无恶不作的大妖怪手里救下了十个孩子呐！这可是我儿子哟！”\n...\n“哎哎，快别说了妈！”",
+          "sentiment_score": 0.9999,
+          "cluster_id": 6
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4596073934",
+          "author": "水曰",
+          "rating": 4,
+          "votes": 6869,
+          "comment_time": null,
+          "content": "美术第一梯队，但当年独步天下的美影厂也难以复现其巅峰。表达的风格我喜欢，中式幽默无厘头，尤其是黄鼠狼和二狗的设计，太搞笑了。再说缺点，主题上有个问题就是用“做自己”的口号来代替“做正确的事”这个具体的表达。就像蛤蟆一开始自己的初心就是长生不老，而后面的转变怎么能用“做自己”而概括呢。决战前猩猩喊出的“我是齐天大圣”就是剧情转折的分水岭，之前是优秀的喜剧，之后是匹夫一怒的过燃，催动了本篇泪点燃点的高潮，也掩盖了上述的缺点。结尾弥勒属于美影厂的老传统主题了，也更加凸显了前面不可为而为之的可贵与无力，这样也让四个杂鱼干翻小boss的合理性得到解释。\n\nps：面对黄眉质问，野猪说“为了活出我喜欢的样子”，这就是败笔的集中体现，过于空洞的口号，过于正确的废话。",
+          "sentiment_score": 1.0,
+          "cluster_id": 14
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4554362440",
+          "author": "Nemooo",
+          "rating": 4,
+          "votes": 5666,
+          "comment_time": null,
+          "content": "虽然和如来认识才能取经，但是不妨碍你做自己喜欢做的事。",
+          "sentiment_score": 0.5368,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4595517688",
+          "author": "嘟嘟熊之父",
+          "rating": 4,
+          "votes": 4631,
+          "comment_time": null,
+          "content": "比大多数真人电影更真人。密集的笑声背后总是辛酸，最动人之处在于他们并不清楚自己反抗的是什么，也没有任何灯塔指引他们前进的方向，却是命格的生来卑贱塑造了他们破除命格掌控命运的方式。在这个夹缝中求生存的世界中，每一幕都关于相信——从自轻自嘲到惺惺相惜，从错误百出的相遇到分离作战的险境，从屡战屡败的挫折到无人正名的胜利，寓言与真实相互映照。明辨是非曲折，勇敢阻止恶行，绝不同流合污，那些现实生活中我们永远做不到的，是这些小妖怪们，帮我们圆了梦。",
+          "sentiment_score": 1.0,
+          "cluster_id": 4
+        }
+      ],
+      "5_star": [
+        {
+          "table": "short_comments",
+          "comment_id": "4603442414",
+          "author": "小金",
+          "rating": 5,
+          "votes": 25665,
+          "comment_time": null,
+          "content": "社会的边角料，妈妈的小骄傲；\n取经的冒牌货，人生的真主角。",
+          "sentiment_score": 0.9995,
+          "cluster_id": 8
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4605747946",
+          "author": "英子yiyi",
+          "rating": 5,
+          "votes": 22807,
+          "comment_time": null,
+          "content": "四星半。总觉得最开始小寺庙的老方丈，大概是看穿了四只小妖的。施以饭食，赠以袈裟，佛渡众生，不分妖仙。",
+          "sentiment_score": 0.2137,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4595842817",
+          "author": "标本师库特",
+          "rating": 5,
+          "votes": 20280,
+          "comment_time": null,
+          "content": "对我来说，最震撼的片段是决战之后的平静时刻，满身是伤的四人组陆续变回原形，小猪妖直到最后也还是没能说出自己的名字，依旧是无名之辈，没有得道成仙，更没有逆天改命。待野猪、蛤蟆、黄鼠狼、猩猩四散而去，太阳照常升起，一切平静得就像什么都没发生过。人们都说这个世界就是个巨大的草台班子，何必要认真呢？那九九八十一关的各路妖怪，说到底也不过是被神仙沿路安排的演员而已。但小妖怪们不同意，他们就偏偏愿意如此可可爱爱的、豁出命去认真一次。是不是小人物不重要，因为见证这一切的山与水都会记得，供奉着泥塑的村民也都会记得。",
+          "sentiment_score": 1.0,
+          "cluster_id": 19
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4604436894",
+          "author": "Sanliy",
+          "rating": 5,
+          "votes": 17722,
+          "comment_time": null,
+          "content": "最好的处理就是孙悟空没出来拯救他们。",
+          "sentiment_score": 0.5395,
+          "cluster_id": 12
+        },
+        {
+          "table": "short_comments",
+          "comment_id": "4603034458",
+          "author": "水色",
+          "rating": 5,
+          "votes": 14267,
+          "comment_time": null,
+          "content": "如果我还是个小孩，或许就不会像现在这样泪流满面",
+          "sentiment_score": 0.7882,
+          "cluster_id": 8
+        }
+      ]
+    },
+    "bilibili_composite_reviews": [
+      {
+        "bvid": "BV1ZrtZzmENh",
+        "video_index": 1,
+        "title": "为什么《浪浪山小妖怪》是一部人民史观神作？全网最硬核解析！颠覆式解读大结局！",
+        "description": "满分！！！！！！！！！！！！！, 视频播放量 1927012、弹幕量 6686、点赞数 45364、投硬币枚数 15323、收藏人数 26163、转发人数 14537, 视频作者 陈家出了个秀才, 作者简介 专注解析影视神作！听说你有一部戏看不懂？（商务合作请私信说明来意～），相关视频：浪浪山后续终于出来了，小猪打回原形回到猪妈妈身边！，浪浪山小妖怪 出新番外了，【浪浪山小妖怪】笑中带泪！“打工妖”凑成的草台班子，浪浪山小妖怪和86版西游记的雷音寺，一个搞笑，一个讽刺，好一个“法相庄严”啊！，中国奇谭《小妖怪的夏天》真实结局。，这只公鸡在演我上班～",
+        "video_url": "https://www.bilibili.com/video/BV1ZrtZzmENh",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "272456579408",
+            "author": "nimledebz",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 3470,
+            "comment_time": "2025-08-13 18:06:06",
+            "content": "电影开始还不明白为什么英译是nobody，结局才懂，四个小家伙到最后被打回原形，没说出自己的名字（翻译真的是做到了信达雅）",
+            "sentiment_score": 0.9998
+          },
+          {
+            "comment_id": "273391039584",
+            "author": "郁闷AA",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 2730,
+            "comment_time": "2025-08-20 22:54:35",
+            "content": "很好看。个人感觉比哪吒2好看。别打我。。。",
+            "sentiment_score": 0.9307
+          },
+          {
+            "comment_id": "271611932433",
+            "author": "路过的父亲",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 1757,
+            "comment_time": "2025-08-17 00:26:12",
+            "content": "我觉得这部电影结尾其实有点理想主义和奉献精神的。四个小妖怪拼尽全力最后被打回原形，看似好像什么都没改变，但是却实实在在的救了10个童男童女。弥勒哈哈大笑是因为这四个小妖已经完成了取经任务了。他们自己有了自己的供奉，有人给他们四个开宗立庙，这已经算是功德加身了。最后猴子说知道四个小妖的事儿还给了四根毫毛，就像是在灵山佛祖封唐僧他们封号一样，属于是修成正果的一种。结尾不是那种合家欢的类型，比较现实，但又挺欣慰的。四个小英雄牺牲换10个童男童女的精神怎么不算是一种热血番呢？",
+            "sentiment_score": 1.0
+          },
+          {
+            "comment_id": "272599852416",
+            "author": "善良的小矿工",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 1397,
+            "comment_time": "2025-08-14 19:12:25",
+            "content": "来都来了，那就看看正片吧~https://www.bilibili.com/bangumi/play/ep706666",
+            "sentiment_score": 0.4989
+          },
+          {
+            "comment_id": "282051351953",
+            "author": "老朽是男孩子",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 996,
+            "comment_time": "2025-11-30 17:36:51",
+            "content": "电影看一半你会觉得猪爸是个废物，但是你看完了你应该知道猪爸也是为了某件事开了大招，即便这样还没打回原形。",
+            "sentiment_score": 0.98
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      },
+      {
+        "bvid": "BV1NEU6BVEWf",
+        "video_index": 2,
+        "title": "一口气看完高分国产动画电影《浪浪山小妖怪》",
+        "description": "一口气看完高分国产动画电影《浪浪山小妖怪》, 视频播放量 96842、弹幕量 59、点赞数 587、投硬币枚数 66、收藏人数 447、转发人数 179, 视频作者 森森探影, 作者简介 世界电影之旅，带你观赏全球电影。，相关视频：【浪浪山小妖怪】笑中带泪！“打工妖”凑成的草台班子，【哪吒之魔童闹海】打破枷锁，扭转乾坤！踏风火赴热血之战！，《浪浪山小妖怪》第一部分，浪浪山小妖怪全集，【独家】中国奇谭 第1集 小妖怪的夏天【1月国创】，【浪浪山小妖怪】预告 《中国奇谭》首部动画电影，小伙伴们“拼好团”去冒险啦！",
+        "video_url": "https://www.bilibili.com/video/BV1NEU6BVEWf",
+        "hot_comments_count": 5,
+        "hot_comments": [
+          {
+            "comment_id": "283678314720",
+            "author": "如初即如暮",
+            "user_level": 4,
+            "ip_location": "未知",
+            "like_count": 109,
+            "comment_time": "2025-11-27 21:49:08",
+            "content": "很好看，四个小妖最后可以说得到了大圣的认可，保命毫毛既是能护住四小妖最后的元灵的宝贝，也是宣告，这四个小崽子以后就是我罩着的，最后四个小妖受了香火，以后不会再是普通妖怪了，只要好好修炼，能成地仙，勉强算修仙成功了，至于孙悟空为什么会知道前因后果，那个老和尚，大概率是猴子在团队休息的时候，自己去探路的时候变的",
+            "sentiment_score": 0.9995
+          },
+          {
+            "comment_id": "281878198225",
+            "author": "哲学复兴丶",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 23,
+            "comment_time": "2025-11-28 22:55:27",
+            "content": "往坏的想，四个小家伙把弥勒佛的弟子干了，这哪是干弥勒佛，这分明是打弥勒佛的脸啊，所以彻底变回原形，也就对应社会普通人彻底被干翻，例如给你上了征信之类，连工作都彻底没了，还可能被各种针对穿小鞋。猴子给了四根毛，代表猴子打算罩他们，但是最多也只能做到保命，悲哀。至于吃到香火，只能说明永远活在了人们心中",
+            "sentiment_score": 0.9963
+          },
+          {
+            "comment_id": "283723790112",
+            "author": "滴水檐o",
+            "user_level": 5,
+            "ip_location": "未知",
+            "like_count": 14,
+            "comment_time": "2025-11-28 12:41:00",
+            "content": "这电影都说看哭了看哭了的，所以我就没看。不爱看催泪电影",
+            "sentiment_score": 0.9867
+          },
+          {
+            "comment_id": "281848338113",
+            "author": "一千五百年的旅途",
+            "user_level": 6,
+            "ip_location": "未知",
+            "like_count": 10,
+            "comment_time": "2025-11-28 17:50:47",
+            "content": "四个小家伙最后就是配太子跑步了",
+            "sentiment_score": 0.9766
+          },
+          {
+            "comment_id": "282349113089",
+            "author": "我没任何东西",
+            "user_level": 4,
+            "ip_location": "未知",
+            "like_count": 7,
+            "comment_time": "2025-12-03 21:57:17",
+            "content": "小雷音封不了真大圣，假西行出了个真天蓬",
+            "sentiment_score": 0.0204
+          }
+        ],
+        "composite_type": "bilibili_video_and_5_comments"
+      }
+    ]
+  }
+}

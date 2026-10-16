@@ -1,0 +1,519 @@
+{
+  "question": "问题1：正面评价和负面评价分别集中在哪些主题，二者关注重点有何差异？",
+  "sample_overview": {
+    "total_reviews": 7639,
+    "total_positive": 7006,
+    "total_negative": 633,
+    "overall_positive_rate": 0.9171357507527164,
+    "overall_negative_rate": 0.08286424924728368
+  },
+  "chi2_test": {
+    "chi2_statistic": 280.0233754477338,
+    "p_value": 1.109939313192548e-56,
+    "dof": 7,
+    "is_significant": true,
+    "interpretation": "主题分布与评论情感极性存在极显著的统计学关联 (p < 0.001)"
+  },
+  "global_topic_breakdown": [
+    {
+      "global_cluster_id": 0,
+      "topic_label": "【剧情节奏、剧本打磨、文戏争议】",
+      "total_count": 832,
+      "proportion": 0.10891477942139023,
+      "avg_sentiment": 0.9062713632841247,
+      "avg_rating": 3.7010443864229763,
+      "pos_count": 758,
+      "neg_count": 74,
+      "pos_rate": 0.9110576923076923,
+      "neg_rate": 0.0889423076923077,
+      "share_of_all_positive": 0.1081929774479018,
+      "share_of_all_negative": 0.11690363349131122,
+      "neg_enrichment_ratio": 1.073349586827075,
+      "high_star_count": 468,
+      "low_star_count": 145,
+      "high_star_rate": 0.5625,
+      "low_star_rate": 0.17427884615384615
+    },
+    {
+      "global_cluster_id": 1,
+      "topic_label": "【烂片争议、票房奇观、观众预期】",
+      "total_count": 1850,
+      "proportion": 0.2421782955884278,
+      "avg_sentiment": 0.8958794389332453,
+      "avg_rating": 3.632176234979973,
+      "pos_count": 1664,
+      "neg_count": 186,
+      "pos_rate": 0.8994594594594595,
+      "neg_rate": 0.10054054054054054,
+      "share_of_all_positive": 0.2375107051099058,
+      "share_of_all_negative": 0.2938388625592417,
+      "neg_enrichment_ratio": 1.2133162546432688,
+      "high_star_count": 912,
+      "low_star_count": 371,
+      "high_star_rate": 0.492972972972973,
+      "low_star_rate": 0.20054054054054055
+    },
+    {
+      "global_cluster_id": 2,
+      "topic_label": "【中国学派崛起、国产动画工业巅峰】",
+      "total_count": 807,
+      "proportion": 0.10564209975127635,
+      "avg_sentiment": 0.9633848158853807,
+      "avg_rating": 4.069111424541608,
+      "pos_count": 780,
+      "neg_count": 27,
+      "pos_rate": 0.966542750929368,
+      "neg_rate": 0.03345724907063197,
+      "share_of_all_positive": 0.11133314302026834,
+      "share_of_all_negative": 0.04265402843601896,
+      "neg_enrichment_ratio": 0.4037597561620183,
+      "high_star_count": 533,
+      "low_star_count": 85,
+      "high_star_rate": 0.6604708798017348,
+      "low_star_rate": 0.10532837670384139
+    },
+    {
+      "global_cluster_id": 3,
+      "topic_label": "【李白高适、盛唐气象、诗意美学】",
+      "total_count": 742,
+      "proportion": 0.09713313260898024,
+      "avg_sentiment": 0.9772234539550126,
+      "avg_rating": 4.053763440860215,
+      "pos_count": 728,
+      "neg_count": 14,
+      "pos_rate": 0.9811320754716981,
+      "neg_rate": 0.018867924528301886,
+      "share_of_all_positive": 0.10391093348558378,
+      "share_of_all_negative": 0.022116903633491312,
+      "neg_enrichment_ratio": 0.22769680169304596,
+      "high_star_count": 480,
+      "low_star_count": 72,
+      "high_star_rate": 0.6469002695417789,
+      "low_star_rate": 0.09703504043126684
+    },
+    {
+      "global_cluster_id": 4,
+      "topic_label": "【文人命运、理想坚守、盛衰唏嘘】",
+      "total_count": 687,
+      "proportion": 0.08993323733472967,
+      "avg_sentiment": 0.9365845297879398,
+      "avg_rating": 4.11869918699187,
+      "pos_count": 647,
+      "neg_count": 40,
+      "pos_rate": 0.9417758369723436,
+      "neg_rate": 0.05822416302765648,
+      "share_of_all_positive": 0.09234941478732515,
+      "share_of_all_negative": 0.0631911532385466,
+      "neg_enrichment_ratio": 0.7026451522405495,
+      "high_star_count": 457,
+      "low_star_count": 53,
+      "high_star_rate": 0.6652110625909753,
+      "low_star_rate": 0.07714701601164484
+    },
+    {
+      "global_cluster_id": 5,
+      "topic_label": "【现实共情、打工人、生活心酸】",
+      "total_count": 960,
+      "proportion": 0.12567089933237335,
+      "avg_sentiment": 0.7804692084262869,
+      "avg_rating": 3.770935960591133,
+      "pos_count": 765,
+      "neg_count": 195,
+      "pos_rate": 0.796875,
+      "neg_rate": 0.203125,
+      "share_of_all_positive": 0.10919212103910933,
+      "share_of_all_negative": 0.3080568720379147,
+      "neg_enrichment_ratio": 2.451298380726698,
+      "high_star_count": 534,
+      "low_star_count": 171,
+      "high_star_rate": 0.55625,
+      "low_star_rate": 0.178125
+    },
+    {
+      "global_cluster_id": 6,
+      "topic_label": "【神话角色解构、经典IP衍生】",
+      "total_count": 1105,
+      "proportion": 0.1446524414190339,
+      "avg_sentiment": 0.9424325894446499,
+      "avg_rating": 3.987817258883249,
+      "pos_count": 1043,
+      "neg_count": 62,
+      "pos_rate": 0.9438914027149321,
+      "neg_rate": 0.056108597285067875,
+      "share_of_all_positive": 0.14887239508992292,
+      "share_of_all_negative": 0.09794628751974724,
+      "neg_enrichment_ratio": 0.6771146519125332,
+      "high_star_count": 691,
+      "low_star_count": 131,
+      "high_star_rate": 0.6253393665158371,
+      "low_star_rate": 0.11855203619909502
+    },
+    {
+      "global_cluster_id": 7,
+      "topic_label": "【西游小妖、底层叙事、反套路成长】",
+      "total_count": 656,
+      "proportion": 0.08587511454378845,
+      "avg_sentiment": 0.9399832078740564,
+      "avg_rating": 4.274611398963731,
+      "pos_count": 621,
+      "neg_count": 35,
+      "pos_rate": 0.9466463414634146,
+      "neg_rate": 0.053353658536585365,
+      "share_of_all_positive": 0.08863831001998287,
+      "share_of_all_negative": 0.05529225908372828,
+      "neg_enrichment_ratio": 0.6438682425923785,
+      "high_star_count": 484,
+      "low_star_count": 44,
+      "high_star_rate": 0.7378048780487805,
+      "low_star_rate": 0.06707317073170732
+    }
+  ],
+  "micro_cluster_extremes": {
+    "牛来": {
+      "top_positive_clusters": [
+        {
+          "cluster_id": 14,
+          "count": 27,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9787356326562067,
+          "avg_rating": 4.105263157894737
+        },
+        {
+          "cluster_id": 15,
+          "count": 101,
+          "pos_rate": 0.9900990099009901,
+          "neg_rate": 0.009900990099009901,
+          "avg_sent": 0.9876980063126927,
+          "avg_rating": 4.0
+        },
+        {
+          "cluster_id": 19,
+          "count": 63,
+          "pos_rate": 0.9682539682539683,
+          "neg_rate": 0.031746031746031744,
+          "avg_sent": 0.9650342837961355,
+          "avg_rating": 4.3090909090909095
+        }
+      ],
+      "top_negative_clusters": [
+        {
+          "cluster_id": 18,
+          "count": 57,
+          "pos_rate": 0.6491228070175439,
+          "neg_rate": 0.3508771929824561,
+          "avg_sent": 0.6444941050942846,
+          "avg_rating": 3.4473684210526314
+        },
+        {
+          "cluster_id": 7,
+          "count": 58,
+          "pos_rate": 0.6551724137931034,
+          "neg_rate": 0.3448275862068966,
+          "avg_sent": 0.5821663450808446,
+          "avg_rating": 2.872340425531915
+        },
+        {
+          "cluster_id": 6,
+          "count": 45,
+          "pos_rate": 0.7777777777777778,
+          "neg_rate": 0.2222222222222222,
+          "avg_sent": 0.7883362097702454,
+          "avg_rating": 3.103448275862069
+        }
+      ]
+    },
+    "哪吒之魔童闹海": {
+      "top_positive_clusters": [
+        {
+          "cluster_id": 6,
+          "count": 101,
+          "pos_rate": 0.9801980198019802,
+          "neg_rate": 0.019801980198019802,
+          "avg_sent": 0.9804738675867762,
+          "avg_rating": 3.6145833333333335
+        },
+        {
+          "cluster_id": 19,
+          "count": 133,
+          "pos_rate": 0.9699248120300752,
+          "neg_rate": 0.03007518796992481,
+          "avg_sent": 0.968580867399046,
+          "avg_rating": 3.7804878048780486
+        },
+        {
+          "cluster_id": 16,
+          "count": 153,
+          "pos_rate": 0.9673202614379085,
+          "neg_rate": 0.032679738562091505,
+          "avg_sent": 0.9628602423060497,
+          "avg_rating": 3.5815602836879434
+        }
+      ],
+      "top_negative_clusters": [
+        {
+          "cluster_id": 17,
+          "count": 76,
+          "pos_rate": 0.5921052631578947,
+          "neg_rate": 0.40789473684210525,
+          "avg_sent": 0.583630834963728,
+          "avg_rating": 3.1506849315068495
+        },
+        {
+          "cluster_id": 7,
+          "count": 10,
+          "pos_rate": 0.7,
+          "neg_rate": 0.3,
+          "avg_sent": 0.6334181807653125,
+          "avg_rating": 2.8
+        },
+        {
+          "cluster_id": 15,
+          "count": 114,
+          "pos_rate": 0.7894736842105263,
+          "neg_rate": 0.21052631578947367,
+          "avg_sent": 0.7830424682129196,
+          "avg_rating": 3.0849056603773586
+        }
+      ]
+    },
+    "长安三万里": {
+      "top_positive_clusters": [
+        {
+          "cluster_id": 1,
+          "count": 93,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9957325152369221,
+          "avg_rating": 4.444444444444445
+        },
+        {
+          "cluster_id": 10,
+          "count": 110,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9983616966580349,
+          "avg_rating": 4.01063829787234
+        },
+        {
+          "cluster_id": 14,
+          "count": 105,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9975819408553313,
+          "avg_rating": 4.282828282828283
+        }
+      ],
+      "top_negative_clusters": [
+        {
+          "cluster_id": 6,
+          "count": 11,
+          "pos_rate": 0.5454545454545454,
+          "neg_rate": 0.45454545454545453,
+          "avg_sent": 0.5712937623711419,
+          "avg_rating": 3.4
+        },
+        {
+          "cluster_id": 7,
+          "count": 74,
+          "pos_rate": 0.7162162162162162,
+          "neg_rate": 0.28378378378378377,
+          "avg_sent": 0.7307657706435685,
+          "avg_rating": 3.661764705882353
+        },
+        {
+          "cluster_id": 12,
+          "count": 55,
+          "pos_rate": 0.8727272727272727,
+          "neg_rate": 0.12727272727272726,
+          "avg_sent": 0.8587746435792765,
+          "avg_rating": 3.816326530612245
+        }
+      ]
+    },
+    "浪浪山小妖怪": {
+      "top_positive_clusters": [
+        {
+          "cluster_id": 2,
+          "count": 65,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9967803194367397,
+          "avg_rating": 3.9655172413793105
+        },
+        {
+          "cluster_id": 5,
+          "count": 100,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.9961366442411033,
+          "avg_rating": 4.4222222222222225
+        },
+        {
+          "cluster_id": 11,
+          "count": 57,
+          "pos_rate": 1.0,
+          "neg_rate": 0.0,
+          "avg_sent": 0.991699634805641,
+          "avg_rating": 4.294117647058823
+        }
+      ],
+      "top_negative_clusters": [
+        {
+          "cluster_id": 8,
+          "count": 54,
+          "pos_rate": 0.7592592592592593,
+          "neg_rate": 0.24074074074074073,
+          "avg_sent": 0.73103866600001,
+          "avg_rating": 4.346153846153846
+        },
+        {
+          "cluster_id": 7,
+          "count": 64,
+          "pos_rate": 0.859375,
+          "neg_rate": 0.140625,
+          "avg_sent": 0.8725323932314217,
+          "avg_rating": 4.568627450980392
+        },
+        {
+          "cluster_id": 13,
+          "count": 74,
+          "pos_rate": 0.8783783783783784,
+          "neg_rate": 0.12162162162162163,
+          "avg_sent": 0.880682382168492,
+          "avg_rating": 4.228571428571429
+        }
+      ]
+    }
+  },
+  "evidence_positive_samples": [
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 3,
+      "topic_label": "【李白高适、盛唐气象、诗意美学】",
+      "rating": 5.0,
+      "sentiment_score": 0.9999999999996316,
+      "votes": 20196,
+      "snippet": "片子很长，长到将近三个小时，长到身边有小朋友已经坐不住了，片子很短，短到王维张旭李龟年也只能匆匆一瞥，短到装不下李白高适以及盛唐灿烂的几十年，前半场鲜衣怒马少年郎与烈火烹油极尽繁华的盛唐，后半场前途困窘的中年人和高楼倾覆满目疮痍的河山，将进酒把片子推上的貌似是高潮，更是无限悲凉，好在悲凉后是两岸猿声啼不住，轻舟已过万重山"
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 3,
+      "topic_label": "【李白高适、盛唐气象、诗意美学】",
+      "rating": 3.0,
+      "sentiment_score": 0.9940747349983317,
+      "votes": 9926,
+      "snippet": "如果你不知道怎么写作文，就多引用名人名言，电影把这一得分技巧体现的淋漓尽致。"
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 2,
+      "topic_label": "【中国学派崛起、国产动画工业巅峰】",
+      "rating": 5.0,
+      "sentiment_score": 0.9999999999563214,
+      "votes": 6080,
+      "snippet": "看了点映场的《长安三万里》，就我个人而言，毫不夸张的说，是这几年来看过最好的动画电影。 重要的是，动画片本身无需拘泥于选角，不用担心演员无法演绎出角色对应的诗人气概和神韵。有了《白蛇：缘起》的珠玉在前，人们无需担心追光动画的质量，我们有幸能够从动画构建的人物..."
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 2,
+      "topic_label": "【中国学派崛起、国产动画工业巅峰】",
+      "rating": 4.0,
+      "sentiment_score": 1.0,
+      "votes": 5994,
+      "snippet": "国内的动画电影一直在探索自己的风格，这几年已经在中国风的传统美学上做出了中国特色，而《长安三万里》不仅在美学方面做了突破，剧本风格方面也开辟出一种不一样的中国叙事。它的叙事像是展开了一条长长的历史画卷，用传统故事片的方式，不疾不徐地娓娓道来。不搞那些乱七八糟的类型片段子，就是专注于讲一个故事。故事主线是高适和李白长达一生的友情，以他俩为圆心，辐射出一众同一时期的文人墨客，勾出了大唐盛世的另一番景象。大唐盛世背后这一群报国无门、郁郁不得志的年轻人，用两个半小时道尽人世沧桑人情冷暖。安史之乱之后，乱"
+    },
+    {
+      "movie_name": "浪浪山小妖怪",
+      "global_cluster_id": 7,
+      "topic_label": "【西游小妖、底层叙事、反套路成长】",
+      "rating": 5.0,
+      "sentiment_score": 0.9999999988582169,
+      "votes": 20280,
+      "snippet": "对我来说，最震撼的片段是决战之后的平静时刻，满身是伤的四人组陆续变回原形，小猪妖直到最后也还是没能说出自己的名字，依旧是无名之辈，没有得道成仙，更没有逆天改命。待野猪、蛤蟆、黄鼠狼、猩猩四散而去，太阳照常升起，一切平静得就像什么都没发生过。人们都说这个世界就是个巨大的草台班子，何必要认真呢？那九九八十一关的各路妖怪，说到底也不过是被神仙沿路安排的演员而已。但小妖怪们不同意，他们就偏偏愿意如此可可爱爱的、豁出命去认真一次。是不是小人物不重要，因为见证这一切的山与水都会记得，供奉着泥塑的村民也都会记"
+    },
+    {
+      "movie_name": "哪吒之魔童闹海",
+      "global_cluster_id": 7,
+      "topic_label": "【西游小妖、底层叙事、反套路成长】",
+      "rating": 5.0,
+      "sentiment_score": 0.9999999999027218,
+      "votes": 15283,
+      "snippet": "何为“反父权”？79年的哪吒直观地以“反父亲的教导”来代表反父权的思想，19年的魔童哪吒横空出世，哪吒也得以拥有一对爱自己的爸妈，于是反父权=反命运，拒绝标签，我命由我。如果说第一部的反父权是直白对父系权威和命运掌控的反抗，那么25年第二部中的思路则全方位转变：哪吒不再为了反抗而反抗，这反而会导向另一个极端的禁锢；哪吒选择在看清了一切规则后抽身其外，不留任何转圜和调和的余地。我们多少也收到过所谓仙翁的‘绿牌’，但当你祛除所有泡沫，或许发现绿灯红灯根本没那么重要，走对自己的路，是魔又如何？！"
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 4,
+      "topic_label": "【文人命运、理想坚守、盛衰唏嘘】",
+      "rating": 5.0,
+      "sentiment_score": 0.9516609857569687,
+      "votes": 15592,
+      "snippet": "终于懂了“表达了作者的思乡之情”“表达了作者怀才不遇之情”不是简单的一个答案"
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 4,
+      "topic_label": "【文人命运、理想坚守、盛衰唏嘘】",
+      "rating": 4.0,
+      "sentiment_score": 0.9824400553117493,
+      "votes": 14189,
+      "snippet": "那些年少时囫囵吞下的词句，却在某时某刻击中了你。"
+    }
+  ],
+  "evidence_negative_samples": [
+    {
+      "movie_name": "浪浪山小妖怪",
+      "global_cluster_id": 5,
+      "topic_label": "【现实共情、打工人、生活心酸】",
+      "rating": 4.0,
+      "sentiment_score": 0.03559472109581441,
+      "votes": 17784,
+      "snippet": "不知道为啥看到话唠变得沉默有点儿莫名伤心…"
+    },
+    {
+      "movie_name": "牛来",
+      "global_cluster_id": 5,
+      "topic_label": "【现实共情、打工人、生活心酸】",
+      "rating": 5.0,
+      "sentiment_score": 0.08563305556893963,
+      "votes": 6690,
+      "snippet": "要知道可口可乐第一年也只卖了25瓶，时间自会证明《牛来》的伟大👍🏻"
+    },
+    {
+      "movie_name": "牛来",
+      "global_cluster_id": 1,
+      "topic_label": "【烂片争议、票房奇观、观众预期】",
+      "rating": 1.0,
+      "sentiment_score": 0.16730271710402111,
+      "votes": 4617,
+      "snippet": "大家明知道《牛来》烂，还偏要去看，因为受够了那些大导演大明星拍的“精致烂片”——几十上百块一张票，剧本稀碎，不知所云。\n《牛来》烂得坦坦荡荡，至少看的时候能实打实笑出声。与其花钱被那些自以为是优秀高雅艺术的“假大空”糊弄，不如捧个场给这个真·烂片，图个乐子，也算给电影圈提个醒：别把观众当傻子。"
+    },
+    {
+      "movie_name": "牛来",
+      "global_cluster_id": 1,
+      "topic_label": "【烂片争议、票房奇观、观众预期】",
+      "rating": 5.0,
+      "sentiment_score": 0.05277605065074242,
+      "votes": 4030,
+      "snippet": "本世纪最伟大的电影，要不是审核严格，这个片名应该叫牛B."
+    },
+    {
+      "movie_name": "长安三万里",
+      "global_cluster_id": 0,
+      "topic_label": "【剧情节奏、剧本打磨、文戏争议】",
+      "rating": 5.0,
+      "sentiment_score": 0.3789951179169905,
+      "votes": 2634,
+      "snippet": "哥舒翰，未降。"
+    },
+    {
+      "movie_name": "哪吒之魔童闹海",
+      "global_cluster_id": 0,
+      "topic_label": "【剧情节奏、剧本打磨、文戏争议】",
+      "rating": 3.0,
+      "sentiment_score": 0.02281833505441755,
+      "votes": 2599,
+      "snippet": "不知道为啥非得套哪吒的皮，跟哪吒基本没什么关系。屎尿屁笑话太多，还有女性角色被踩掉裙子这种恶俗笑话，石矶也被塑造成这个样子…最有血有肉的角色居然是申公豹"
+    }
+  ]
+}

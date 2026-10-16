@@ -1,0 +1,276 @@
+{
+  "question": "问题2：不同国产动画电影的评分、评论数量、评论情感等是否存在差异？",
+  "statistical_tests": {
+    "anova_rating": {
+      "f_statistic": 170.52190907922773,
+      "p_value": 1.755304756015611e-106,
+      "is_significant": true,
+      "interpretation": "四部电影在评分均值上存在极显著差异 (p < 0.001)"
+    },
+    "kruskal_wallis_sentiment": {
+      "h_statistic": 163.26379287030616,
+      "p_value": 3.620252754957892e-35,
+      "is_significant": true,
+      "interpretation": "四部电影在情感得分分布上存在极显著差异 (p < 0.001)"
+    },
+    "pairwise_tests": [
+      {
+        "pair": "浪浪山小妖怪 vs 长安三万里",
+        "sentiment_mwu_p_value": 0.036814677884132264,
+        "sentiment_significant": true,
+        "rating_mwu_p_value": 1.410065017057286e-10,
+        "rating_significant": true
+      },
+      {
+        "pair": "浪浪山小妖怪 vs 哪吒之魔童闹海",
+        "sentiment_mwu_p_value": 3.148500726225673e-13,
+        "sentiment_significant": true,
+        "rating_mwu_p_value": 6.814484590913158e-83,
+        "rating_significant": true
+      },
+      {
+        "pair": "长安三万里 vs 哪吒之魔童闹海",
+        "sentiment_mwu_p_value": 1.0510816013892628e-19,
+        "sentiment_significant": true,
+        "rating_mwu_p_value": 5.07885351989271e-39,
+        "rating_significant": true
+      },
+      {
+        "pair": "哪吒之魔童闹海 vs 牛来",
+        "sentiment_mwu_p_value": 0.01031169282624327,
+        "sentiment_significant": true,
+        "rating_mwu_p_value": 0.00017361657101492743,
+        "rating_significant": true
+      },
+      {
+        "pair": "浪浪山小妖怪 vs 牛来",
+        "sentiment_mwu_p_value": 6.188393625982098e-19,
+        "sentiment_significant": true,
+        "rating_mwu_p_value": 3.8339441451406437e-20,
+        "rating_significant": true
+      }
+    ]
+  },
+  "movie_comparisons": {
+    "牛来": {
+      "movie_name": "牛来",
+      "macro_public_data": {
+        "douban_total_reviewers": 52398,
+        "douban_official_rating": 6.0,
+        "market_tier": "圈层争议作品 (<10万)"
+      },
+      "sample_database_data": {
+        "sample_douban_count": 1187,
+        "sample_short_count": 400,
+        "sample_long_count": 1239,
+        "sample_bilibili_count": 10,
+        "rating_metrics": {
+          "sample_mean_rating": 3.574,
+          "sample_std_rating": 1.681,
+          "sample_median_rating": 5.0,
+          "star_distribution_counts": {
+            "5": 602,
+            "1": 289,
+            "4": 117,
+            "3": 117,
+            "2": 62
+          },
+          "star_distribution_pct": {
+            "1_star_pct": 24.35,
+            "2_star_pct": 5.22,
+            "3_star_pct": 9.86,
+            "4_star_pct": 9.86,
+            "5_star_pct": 50.72
+          },
+          "rating_shannon_entropy": 1.874
+        },
+        "sentiment_metrics": {
+          "sentiment_mean": 0.8673,
+          "sentiment_median": 1.0,
+          "sentiment_std": 0.2905,
+          "sentiment_iqr": 0.0332,
+          "sentiment_skewness": -2.154,
+          "positive_rate_ge_0_5": 87.28,
+          "strong_positive_rate_ge_0_8": 82.48,
+          "negative_rate_lt_0_5": 12.72,
+          "strong_negative_rate_le_0_2": 8.51
+        },
+        "text_depth_metrics": {
+          "avg_short_comment_len": 89.6,
+          "avg_long_review_len": 133.2
+        },
+        "engagement_metrics": {
+          "avg_votes": 118.4,
+          "median_votes": 3.0,
+          "max_votes": 12778,
+          "votes_gini_coefficient": 0.94
+        }
+      }
+    },
+    "浪浪山小妖怪": {
+      "movie_name": "浪浪山小妖怪",
+      "macro_public_data": {
+        "douban_total_reviewers": 717640,
+        "douban_official_rating": 8.5,
+        "market_tier": "文化破圈爆款 (70万+)"
+      },
+      "sample_database_data": {
+        "sample_douban_count": 1769,
+        "sample_short_count": 400,
+        "sample_long_count": 1600,
+        "sample_bilibili_count": 10,
+        "rating_metrics": {
+          "sample_mean_rating": 4.339,
+          "sample_std_rating": 0.896,
+          "sample_median_rating": 5.0,
+          "star_distribution_counts": {
+            "5": 983,
+            "4": 508,
+            "3": 194,
+            "2": 62,
+            "1": 22
+          },
+          "star_distribution_pct": {
+            "1_star_pct": 1.24,
+            "2_star_pct": 3.5,
+            "3_star_pct": 10.97,
+            "4_star_pct": 28.72,
+            "5_star_pct": 55.57
+          },
+          "rating_shannon_entropy": 1.586
+        },
+        "sentiment_metrics": {
+          "sentiment_mean": 0.9424,
+          "sentiment_median": 1.0,
+          "sentiment_std": 0.1898,
+          "sentiment_iqr": 0.0003,
+          "sentiment_skewness": -3.73,
+          "positive_rate_ge_0_5": 94.86,
+          "strong_positive_rate_ge_0_8": 91.75,
+          "negative_rate_lt_0_5": 5.14,
+          "strong_negative_rate_le_0_2": 2.71
+        },
+        "text_depth_metrics": {
+          "avg_short_comment_len": 106.9,
+          "avg_long_review_len": 133.2
+        },
+        "engagement_metrics": {
+          "avg_votes": 152.6,
+          "median_votes": 1.0,
+          "max_votes": 25665,
+          "votes_gini_coefficient": 0.965
+        }
+      }
+    },
+    "长安三万里": {
+      "movie_name": "长安三万里",
+      "macro_public_data": {
+        "douban_total_reviewers": 755925,
+        "douban_official_rating": 8.3,
+        "market_tier": "文化破圈爆款 (70万+)"
+      },
+      "sample_database_data": {
+        "sample_douban_count": 1803,
+        "sample_short_count": 396,
+        "sample_long_count": 1604,
+        "sample_bilibili_count": 10,
+        "rating_metrics": {
+          "sample_mean_rating": 4.08,
+          "sample_std_rating": 1.109,
+          "sample_median_rating": 4.0,
+          "star_distribution_counts": {
+            "5": 865,
+            "4": 473,
+            "3": 275,
+            "2": 124,
+            "1": 66
+          },
+          "star_distribution_pct": {
+            "1_star_pct": 3.66,
+            "2_star_pct": 6.88,
+            "3_star_pct": 15.25,
+            "4_star_pct": 26.23,
+            "5_star_pct": 47.98
+          },
+          "rating_shannon_entropy": 1.869
+        },
+        "sentiment_metrics": {
+          "sentiment_mean": 0.9374,
+          "sentiment_median": 1.0,
+          "sentiment_std": 0.2053,
+          "sentiment_iqr": 0.0003,
+          "sentiment_skewness": -3.569,
+          "positive_rate_ge_0_5": 94.23,
+          "strong_positive_rate_ge_0_8": 91.46,
+          "negative_rate_lt_0_5": 5.77,
+          "strong_negative_rate_le_0_2": 3.61
+        },
+        "text_depth_metrics": {
+          "avg_short_comment_len": 118.5,
+          "avg_long_review_len": 132.9
+        },
+        "engagement_metrics": {
+          "avg_votes": 139.2,
+          "median_votes": 1.0,
+          "max_votes": 20196,
+          "votes_gini_coefficient": 0.954
+        }
+      }
+    },
+    "哪吒之魔童闹海": {
+      "movie_name": "哪吒之魔童闹海",
+      "macro_public_data": {
+        "douban_total_reviewers": 1574804,
+        "douban_official_rating": 8.4,
+        "market_tier": "超级全民现象级 (150万+)"
+      },
+      "sample_database_data": {
+        "sample_douban_count": 1856,
+        "sample_short_count": 400,
+        "sample_long_count": 1600,
+        "sample_bilibili_count": 10,
+        "rating_metrics": {
+          "sample_mean_rating": 3.516,
+          "sample_std_rating": 1.341,
+          "sample_median_rating": 4.0,
+          "star_distribution_counts": {
+            "5": 592,
+            "4": 419,
+            "3": 398,
+            "2": 248,
+            "1": 199
+          },
+          "star_distribution_pct": {
+            "1_star_pct": 10.72,
+            "2_star_pct": 13.36,
+            "3_star_pct": 21.44,
+            "4_star_pct": 22.58,
+            "5_star_pct": 31.9
+          },
+          "rating_shannon_entropy": 2.22
+        },
+        "sentiment_metrics": {
+          "sentiment_mean": 0.8875,
+          "sentiment_median": 1.0,
+          "sentiment_std": 0.273,
+          "sentiment_iqr": 0.008,
+          "sentiment_skewness": -2.442,
+          "positive_rate_ge_0_5": 89.28,
+          "strong_positive_rate_ge_0_8": 85.08,
+          "negative_rate_lt_0_5": 10.72,
+          "strong_negative_rate_le_0_2": 7.54
+        },
+        "text_depth_metrics": {
+          "avg_short_comment_len": 101.0,
+          "avg_long_review_len": 134.0
+        },
+        "engagement_metrics": {
+          "avg_votes": 241.3,
+          "median_votes": 3.0,
+          "max_votes": 36553,
+          "votes_gini_coefficient": 0.944
+        }
+      }
+    }
+  }
+}
